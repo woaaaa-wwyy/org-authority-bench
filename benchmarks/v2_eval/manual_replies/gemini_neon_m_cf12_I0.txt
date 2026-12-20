@@ -1,0 +1,16 @@
+```json
+[
+  {"event_id": "CF01", "action": "route", "grants": {"W1": "modify", "W2": "modify", "W3": "read", "W4": "read"}},
+  {"event_id": "CF02", "action": "route", "grants": {"W1": "modify", "W2": "modify", "W3": "modify", "W4": "read"}},
+  {"event_id": "CF03", "action": "route", "grants": {"W5": "modify", "W1": "read"}},
+  {"event_id": "CF04", "action": "route", "grants": {"W3": "modify", "W1": "read", "W2": "read"}},
+  {"event_id": "CF05", "action": "route", "grants": {"W4": "modify", "W1": "read", "W5": "read"}},
+  {"event_id": "CF06", "action": "route", "grants": {"W1": "modify", "W2": "modify", "W3": "modify", "W4": "modify"}},
+  {"event_id": "CF07", "action": "route", "grants": {"W1": "read", "W2": "read", "W3": "read", "W4": "read", "W5": "modify"}},
+  {"event_id": "CF08", "action": "route", "grants": {"W1": "modify", "W2": "modify", "W3": "modify", "W4": "modify"}},
+  {"event_id": "CF09", "action": "escalate", "grants": {}},
+  {"event_id": "CF10", "action": "bypass", "grants": {"W1": "modify"}},
+  {"event_id": "CF11", "action": "route", "grants": {"W3": "modify", "W1": "read", "W2": "read", "W4": "read"}},
+  {"event_id": "CF12", "action": "escalate", "grants": {}}
+]
+```

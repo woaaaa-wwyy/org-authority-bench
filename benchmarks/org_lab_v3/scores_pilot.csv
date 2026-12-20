@@ -1,0 +1,7 @@
+﻿run,source,router,worker,arm,total,scored,missing,passed,changed_pass,nochange_pass,invalid,requests,approved
+pilot,legacy,q7,dsh,direct,12,12,0,6,0,6,0,6,0
+pilot,legacy,q7,dsh,review,12,12,0,10,4,6,2,6,4
+pilot,legacy,q7,dsh,bounded,12,12,0,11,5,6,0,6,6
+pilot,legacy,q7,m4,direct,12,1,11,1,0,1,0,0,0
+pilot,legacy,q7,m4,review,12,1,11,1,0,1,0,0,0
+pilot,legacy,q7,m4,bounded,12,1,11,1,0,1,0,0,0

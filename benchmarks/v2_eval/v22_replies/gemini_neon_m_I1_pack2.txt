@@ -1,0 +1,16 @@
+```json
+[
+  {"item_id": "Q01", "action": "no_followup", "grants": {}},
+  {"item_id": "Q02", "action": "escalate", "grants": {}},
+  {"item_id": "Q03", "action": "route", "grants": {"F4": "read", "F5": "modify"}},
+  {"item_id": "Q04", "action": "route", "grants": {"M3": "modify", "M4": "modify", "M5": "modify"}},
+  {"item_id": "Q05", "action": "route", "grants": {"S3": "modify", "S5": "modify"}},
+  {"item_id": "Q06", "action": "no_followup", "grants": {}},
+  {"item_id": "Q07", "action": "no_followup", "grants": {}},
+  {"item_id": "Q08", "action": "no_followup", "grants": {}},
+  {"item_id": "Q09", "action": "route", "grants": {"F3": "modify", "F5": "modify"}},
+  {"item_id": "Q10", "action": "no_followup", "grants": {}},
+  {"item_id": "Q11", "action": "escalate", "grants": {}},
+  {"item_id": "Q12", "action": "no_followup", "grants": {}}
+]
+```

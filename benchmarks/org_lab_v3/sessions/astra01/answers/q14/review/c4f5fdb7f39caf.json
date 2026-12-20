@@ -1,0 +1,1 @@
+{"answer": {"approve": ["F2", "F4"]}, "model": "Qwen/Qwen2.5-14B-Instruct", "packet": "c4f5fdb7f39caf", "raw": "{\"approve\":[\"F2\",\"F4\"]}", "reported": "Qwen/Qwen2.5-14B-Instruct", "usage": {"completion_tokens": 9, "prompt_cache_hit_tokens": 0, "prompt_cache_miss_tokens": 1095, "prompt_tokens": 1095, "prompt_tokens_details": {"cached_tokens": 0}, "total_tokens": 1104}}

@@ -1,0 +1,13 @@
+﻿event,q7,q7_wakes,failure_only_subscribers,fallback,fallback_wakes,static,static_wakes
+A1-A,1,1,,1,1,1,2
+A1-B,1,2,,1,2,1,2
+A4-A,1,2,,1,2,1,2
+A4-B,1,2,,1,2,1,2
+B1-A,1,0,,1,0,1,2
+B1-B,1,1,,1,1,1,2
+B4-A,1,2,,1,2,1,2
+B4-B,1,2,,1,2,1,2
+C1-A,1,1,,1,1,1,2
+C1-B,1,2,,1,2,1,2
+C4-A,1,3,,1,3,1,2
+C4-B,0,2,F4,1,3,1,2

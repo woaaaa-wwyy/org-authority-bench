@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" font-family="'Microsoft YaHei','Segoe UI',sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="50" y="38" font-size="13" font-weight="700" fill="#1b2330">(a) Router 决策数（40 条消息，20 组流均值）</text>
+<rect x="50" y="60" width="420" height="240" fill="#fbfcfe" stroke="#dce3ee"/>
+<rect x="69.7" y="108.5" width="65.6" height="191.5" fill="#9dbaf0" opacity="0.86"/>
+<text x="102.5" y="102.5" font-size="11" font-weight="600" text-anchor="middle" fill="#33415c">40</text>
+<text x="102.5" y="318.0" font-size="11" text-anchor="middle" fill="#4a5568">A 单会话</text>
+<rect x="174.7" y="108.5" width="65.6" height="191.5" fill="#e07a5f" opacity="0.86"/>
+<text x="207.5" y="102.5" font-size="11" font-weight="600" text-anchor="middle" fill="#33415c">40</text>
+<text x="207.5" y="318.0" font-size="11" text-anchor="middle" fill="#4a5568">A2 委派80%</text>
+<rect x="279.7" y="108.5" width="65.6" height="191.5" fill="#2f6df6" opacity="0.86"/>
+<text x="312.5" y="102.5" font-size="11" font-weight="600" text-anchor="middle" fill="#33415c">40</text>
+<text x="312.5" y="318.0" font-size="11" text-anchor="middle" fill="#4a5568">B Router+Worker</text>
+<rect x="384.7" y="146.8" width="65.6" height="153.2" fill="#1f7a45" opacity="0.86"/>
+<text x="417.5" y="140.8" font-size="11" font-weight="600" text-anchor="middle" fill="#33415c">32</text>
+<text x="417.5" y="318.0" font-size="11" text-anchor="middle" fill="#4a5568">C +订阅直通</text>
+<text x="540" y="38" font-size="13" font-weight="700" fill="#1b2330">(b) 端到端任务延迟中位数（秒，20 组流汇总）</text>
+<rect x="540" y="60" width="420" height="240" fill="#fbfcfe" stroke="#dce3ee"/>
+<rect x="559.7" y="127.2" width="65.6" height="172.8" fill="#9dbaf0" opacity="0.86"/>
+<text x="592.5" y="121.2" font-size="11" font-weight="600" text-anchor="middle" fill="#33415c">42.5</text>
+<text x="592.5" y="318.0" font-size="11" text-anchor="middle" fill="#4a5568">A 单会话</text>
+<rect x="664.7" y="108.5" width="65.6" height="191.5" fill="#e07a5f" opacity="0.86"/>
+<text x="697.5" y="102.5" font-size="11" font-weight="600" text-anchor="middle" fill="#33415c">47.1</text>
+<text x="697.5" y="318.0" font-size="11" text-anchor="middle" fill="#4a5568">A2 委派80%</text>
+<rect x="769.7" y="127.2" width="65.6" height="172.8" fill="#2f6df6" opacity="0.86"/>
+<text x="802.5" y="121.2" font-size="11" font-weight="600" text-anchor="middle" fill="#33415c">42.5</text>
+<text x="802.5" y="318.0" font-size="11" text-anchor="middle" fill="#4a5568">B Router+Worker</text>
+<rect x="874.7" y="133.7" width="65.6" height="166.3" fill="#1f7a45" opacity="0.86"/>
+<text x="907.5" y="127.7" font-size="11" font-weight="600" text-anchor="middle" fill="#33415c">40.9</text>
+<text x="907.5" y="318.0" font-size="11" text-anchor="middle" fill="#4a5568">C +订阅直通</text>
+</svg>

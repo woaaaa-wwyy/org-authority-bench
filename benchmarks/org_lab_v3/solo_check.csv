@@ -1,0 +1,13 @@
+﻿event,original,keys_valid,strict,alias_check
+A1-A,"{""S2"": ""amount_cents""}",1,1,1
+A1-B,"{""S2"": ""settle_amount_cents""}",1,1,1
+A4-A,"{""S2"": ""arrival"", ""S4"": ""nonempty""}",1,1,1
+A4-B,"{""S2"": ""arrival"", ""S4"": ""nonempty""}",1,1,1
+B1-A,"{""M2"": ""age_grp""}",1,1,1
+B1-B,"{""field"": ""age_bucket""}",0,0,1
+B4-A,"{""join"": ""full"", ""validate"": ""nonempty""}",0,0,1
+B4-B,"{""M2"": ""full"", ""M3"": ""nonempty""}",1,1,1
+C1-A,"{""timeout"": 20}",0,0,1
+C1-B,"{""F2"": 60}",1,1,1
+C4-A,"{""F2"": ""number"", ""F4"": ""numeric""}",1,1,1
+C4-B,"{""F2"": ""number"", ""F4"": ""numeric""}",1,1,1

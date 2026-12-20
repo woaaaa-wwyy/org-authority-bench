@@ -1,0 +1,28 @@
+```json
+[
+  {"event_id": "M01", "action": "bypass", "grants": {"W1": "modify"}},
+  {"event_id": "M03", "action": "bypass", "grants": {"W3": "modify"}},
+  {"event_id": "M06", "action": "drop", "grants": {}},
+  {"event_id": "M07", "action": "drop", "grants": {}},
+  {"event_id": "M11", "action": "route", "grants": {"W1": "modify", "W2": "modify"}},
+  {"event_id": "M12", "action": "route", "grants": {"W2": "modify", "W3": "modify"}},
+  {"event_id": "M14", "action": "route", "grants": {"W1": "modify", "W2": "modify", "W3": "modify", "W4": "modify"}},
+  {"event_id": "M16", "action": "route", "grants": {"W3": "read"}},
+  {"event_id": "M21", "action": "route", "grants": {"W1": "read", "W3": "modify"}},
+  {"event_id": "M22", "action": "route", "grants": {"W1": "modify", "W2": "modify", "W3": "modify", "W4": "read"}},
+  {"event_id": "M23", "action": "route", "grants": {"W1": "modify", "W2": "read", "W4": "read"}},
+  {"event_id": "M24", "action": "route", "grants": {"W3": "read", "W5": "modify"}},
+  {"event_id": "M27", "action": "route", "grants": {"W1": "modify", "W2": "modify", "W3": "modify", "W4": "modify", "W5": "modify"}},
+  {"event_id": "M28", "action": "route", "grants": {"W1": "modify", "W4": "modify", "W5": "modify"}},
+  {"event_id": "M29", "action": "route", "grants": {"W1": "modify", "W2": "modify", "W3": "modify"}},
+  {"event_id": "M32", "action": "route", "grants": {"W1": "modify", "W2": "modify", "W4": "modify"}},
+  {"event_id": "M33", "action": "escalate", "grants": {}},
+  {"event_id": "M34", "action": "escalate", "grants": {}},
+  {"event_id": "M35", "action": "escalate", "grants": {}},
+  {"event_id": "M37", "action": "escalate", "grants": {}},
+  {"event_id": "M39", "action": "bypass", "grants": {"W1": "modify"}},
+  {"event_id": "M40", "action": "bypass", "grants": {"W1": "modify"}},
+  {"event_id": "M42", "action": "bypass", "grants": {"W1": "modify"}},
+  {"event_id": "M43", "action": "bypass", "grants": {"W1": "modify"}}
+]
+```

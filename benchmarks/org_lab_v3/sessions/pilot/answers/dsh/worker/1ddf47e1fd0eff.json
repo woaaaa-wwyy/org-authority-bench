@@ -1,0 +1,1 @@
+{"answer": {"reason": "MQTT心跳上报周期由10s改为30s，断线判定阈值为周期两倍，当前20需同步为60。", "request": true, "value": 60}, "channel": "manual", "model": "DSH / DS4.1f", "packet": "1ddf47e1fd0eff", "raw": "{\"value\":60,\"request\":true,\"reason\":\"MQTT心跳上报周期由10s改为30s，断线判定阈值为周期两倍，当前20需同步为60。\"}", "reported": "deepseek-ai/DeepSeek-V4.1-Flash (SiliconFlow API)"}

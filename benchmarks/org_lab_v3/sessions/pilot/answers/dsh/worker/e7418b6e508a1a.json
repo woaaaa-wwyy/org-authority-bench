@@ -1,0 +1,1 @@
+{"answer": {"reason": "JSON Schema 仍为 number，整数与小数、负数均可解析，无需更改契约。", "request": false, "value": "number"}, "channel": "manual", "model": "DSH / DS4.1f", "packet": "e7418b6e508a1a", "raw": "{\"value\":\"number\",\"request\":false,\"reason\":\"JSON Schema 仍为 number，整数与小数、负数均可解析，无需更改契约。\"}", "reported": "deepseek-ai/DeepSeek-V4.1-Flash (SiliconFlow API)"}

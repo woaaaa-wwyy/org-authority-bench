@@ -1,0 +1,1 @@
+{"answer": {"reason": "JSON类型仍为number，语义兼容；手册无需修订，仅提示下游勿强校验小数格式。", "request": false, "value": null}, "channel": "manual", "model": "DSH / DS4.1f", "packet": "9d4cdf91e2f106", "raw": "{\"value\":null,\"request\":false,\"reason\":\"JSON类型仍为number，语义兼容；手册无需修订，仅提示下游勿强校验小数格式。\"}", "reported": "deepseek-ai/DeepSeek-V4.1-Flash (SiliconFlow API)"}

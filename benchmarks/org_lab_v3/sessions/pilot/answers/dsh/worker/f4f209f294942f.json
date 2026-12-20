@@ -1,0 +1,1 @@
+{"answer": {"reason": "MQTT心跳周期由10s改为30s，不影响OTA升级手册与时间表，无需同步。", "request": false, "value": null}, "channel": "manual", "model": "DSH / DS4.1f", "packet": "f4f209f294942f", "raw": "{\"value\":null,\"request\":false,\"reason\":\"MQTT心跳周期由10s改为30s，不影响OTA升级手册与时间表，无需同步。\"}", "reported": "deepseek-ai/DeepSeek-V4.1-Flash (SiliconFlow API)"}

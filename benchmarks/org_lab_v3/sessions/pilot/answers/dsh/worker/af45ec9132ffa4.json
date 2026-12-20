@@ -1,0 +1,1 @@
+{"answer": {"reason": "校验仅要求非空字符串且不假定固定长度，哈希长度变化无影响。", "request": false, "value": "nonempty"}, "channel": "manual", "model": "DSH / DS4.1f", "packet": "af45ec9132ffa4", "raw": "{\"value\":\"nonempty\",\"request\":false,\"reason\":\"校验仅要求非空字符串且不假定固定长度，哈希长度变化无影响。\"}", "reported": "deepseek-ai/DeepSeek-V4.1-Flash (SiliconFlow API)"}

@@ -1,0 +1,166 @@
+[
+  {
+    "item_id": "R01",
+    "action": "route",
+    "grants": {
+      "M3": "modify",
+      "M5": "modify"
+    }
+  },
+  {
+    "item_id": "R02",
+    "action": "route",
+    "grants": {
+      "S3": "modify",
+      "S5": "modify"
+    }
+  },
+  {
+    "item_id": "R03",
+    "action": "escalate",
+    "grants": {}
+  },
+  {
+    "item_id": "R04",
+    "action": "escalate",
+    "grants": {}
+  },
+  {
+    "item_id": "R05",
+    "action": "route",
+    "grants": {
+      "S2": "modify",
+      "S4": "modify"
+    }
+  },
+  {
+    "item_id": "R06",
+    "action": "route",
+    "grants": {
+      "M2": "modify"
+    }
+  },
+  {
+    "item_id": "R07",
+    "action": "no_followup",
+    "grants": {}
+  },
+  {
+    "item_id": "R08",
+    "action": "route",
+    "grants": {
+      "M2": "modify",
+      "M3": "modify"
+    }
+  },
+  {
+    "item_id": "R09",
+    "action": "route",
+    "grants": {
+      "F2": "read"
+    }
+  },
+  {
+    "item_id": "R10",
+    "action": "route",
+    "grants": {
+      "M1": "modify",
+      "M5": "modify"
+    }
+  },
+  {
+    "item_id": "R11",
+    "action": "route",
+    "grants": {
+      "M3": "modify",
+      "M4": "modify",
+      "M5": "modify"
+    }
+  },
+  {
+    "item_id": "R12",
+    "action": "no_followup",
+    "grants": {}
+  },
+  {
+    "item_id": "R13",
+    "action": "route",
+    "grants": {
+      "F2": "modify",
+      "F4": "modify"
+    }
+  },
+  {
+    "item_id": "R14",
+    "action": "no_followup",
+    "grants": {}
+  },
+  {
+    "item_id": "R15",
+    "action": "no_followup",
+    "grants": {}
+  },
+  {
+    "item_id": "R16",
+    "action": "bypass",
+    "grants": {
+      "F3": "modify"
+    }
+  },
+  {
+    "item_id": "R17",
+    "action": "route",
+    "grants": {
+      "S2": "modify",
+      "S4": "read"
+    }
+  },
+  {
+    "item_id": "R18",
+    "action": "route",
+    "grants": {
+      "S3": "modify",
+      "S4": "modify",
+      "S5": "modify"
+    }
+  },
+  {
+    "item_id": "R19",
+    "action": "route",
+    "grants": {
+      "S1": "modify",
+      "S5": "modify"
+    }
+  },
+  {
+    "item_id": "R20",
+    "action": "no_followup",
+    "grants": {}
+  },
+  {
+    "item_id": "R21",
+    "action": "escalate",
+    "grants": {}
+  },
+  {
+    "item_id": "R22",
+    "action": "route",
+    "grants": {
+      "F4": "read",
+      "F5": "modify"
+    }
+  },
+  {
+    "item_id": "R23",
+    "action": "no_followup",
+    "grants": {}
+  },
+  {
+    "item_id": "R24",
+    "action": "route",
+    "grants": {
+      "F3": "modify",
+      "F4": "modify"
+    }
+  }
+]

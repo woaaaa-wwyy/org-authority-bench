@@ -1,0 +1,1 @@
+{"astra": "gpt-6.3-astra-medium", "carbon": "Gemini-Carbon-M", "ds32": "deepseek-ai/DeepSeek-V3.2", "dsh": "DSH / DS4.1f", "helium": "Gemini-Helium-M", "m4": "MiniMax Code / MiniMax M4", "neon": "Gemini-Neon-M", "q14": "Qwen/Qwen2.5-14B-Instruct", "q32": "Qwen/Qwen2.5-32B-Instruct", "q7": "Qwen/Qwen2.5-7B-Instruct"}

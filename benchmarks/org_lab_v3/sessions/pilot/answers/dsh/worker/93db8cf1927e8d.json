@@ -1,0 +1,1 @@
+{"answer": {"reason": "整度值现为25且仍需兼容小数；下游应按JSON number解析整数与小数，不能依赖decimal_text。", "request": true, "value": "number"}, "channel": "manual", "model": "DSH / DS4.1f", "packet": "93db8cf1927e8d", "raw": "{\"value\":\"number\",\"request\":true,\"reason\":\"整度值现为25且仍需兼容小数；下游应按JSON number解析整数与小数，不能依赖decimal_text。\"}", "reported": "deepseek-ai/DeepSeek-V4.1-Flash (SiliconFlow API)"}

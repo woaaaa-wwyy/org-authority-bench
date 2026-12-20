@@ -1,0 +1,1 @@
+{"answer": {"reason": "S1仅改内部调试日志字段，未改/settle对外JSON，契约字段amount_cents不受影响。", "request": false, "value": "amount_cents"}, "channel": "manual", "model": "DSH / DS4.1f", "packet": "ae74cd63c98599", "raw": "{\"value\":\"amount_cents\",\"request\":false,\"reason\":\"S1仅改内部调试日志字段，未改/settle对外JSON，契约字段amount_cents不受影响。\"}", "reported": "deepseek-ai/DeepSeek-V4.1-Flash (SiliconFlow API)"}

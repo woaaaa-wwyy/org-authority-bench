@@ -1,0 +1,1 @@
+{"answer": {"reason": "算法变更不影响完整标识符连接要求，仍用full可避免前缀截断碰撞。", "request": false, "value": "full"}, "channel": "manual", "model": "DSH / DS4.1f", "packet": "f97a9f89183ea1", "raw": "{\"value\":\"full\",\"request\":false,\"reason\":\"算法变更不影响完整标识符连接要求，仍用full可避免前缀截断碰撞。\"}", "reported": "deepseek-ai/DeepSeek-V4.1-Flash (SiliconFlow API)"}

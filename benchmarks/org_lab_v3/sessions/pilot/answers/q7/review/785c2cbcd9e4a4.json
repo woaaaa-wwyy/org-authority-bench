@@ -1,0 +1,1 @@
+{"answer": {"approve": ["S2"]}, "model": "Qwen/Qwen2.5-7B-Instruct", "packet": "785c2cbcd9e4a4", "raw": "{\"approve\":[\"S2\"]}", "reported": "Qwen/Qwen2.5-7B-Instruct", "usage": {"completion_tokens": 6, "prompt_cache_hit_tokens": 96, "prompt_cache_miss_tokens": 900, "prompt_tokens": 996, "prompt_tokens_details": {"cached_tokens": 96}, "total_tokens": 1002}}

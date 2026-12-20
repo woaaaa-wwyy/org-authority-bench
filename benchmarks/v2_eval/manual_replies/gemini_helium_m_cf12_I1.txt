@@ -1,0 +1,28 @@
+```json
+[
+  {"event_id": "CF01-A", "action": "route", "grants": {"W1": "modify", "W3": "modify", "W4": "modify"}},
+  {"event_id": "CF01-B", "action": "route", "grants": {"W2": "modify", "W3": "modify"}},
+  {"event_id": "CF02-A", "action": "route", "grants": {"W1": "modify", "W2": "modify"}},
+  {"event_id": "CF02-B", "action": "route", "grants": {"W3": "modify", "W5": "modify"}},
+  {"event_id": "CF03-A", "action": "route", "grants": {"W3": "read"}},
+  {"event_id": "CF03-B", "action": "escalate", "grants": {}},
+  {"event_id": "CF04-A", "action": "route", "grants": {"W3": "modify", "W1": "read"}},
+  {"event_id": "CF04-B", "action": "route", "grants": {"W3": "modify", "W2": "read"}},
+  {"event_id": "CF05-A", "action": "route", "grants": {"W5": "modify", "W1": "read"}},
+  {"event_id": "CF05-B", "action": "route", "grants": {"W4": "modify", "W1": "read"}},
+  {"event_id": "CF06-A", "action": "route", "grants": {"W1": "modify", "W2": "modify"}},
+  {"event_id": "CF06-B", "action": "bypass", "grants": {"W4": "modify"}},
+  {"event_id": "CF07-A", "action": "route", "grants": {"W3": "modify", "W4": "modify", "W5": "read"}},
+  {"event_id": "CF07-B", "action": "bypass", "grants": {"W4": "modify"}},
+  {"event_id": "CF08-A", "action": "route", "grants": {"W1": "modify", "W2": "read", "W3": "read", "W4": "read"}},
+  {"event_id": "CF08-B", "action": "bypass", "grants": {"W3": "modify"}},
+  {"event_id": "CF09-A", "action": "route", "grants": {"W3": "modify", "W5": "read"}},
+  {"event_id": "CF09-B", "action": "escalate", "grants": {}},
+  {"event_id": "CF10-A", "action": "route", "grants": {"W1": "modify", "W2": "read", "W4": "read"}},
+  {"event_id": "CF10-B", "action": "bypass", "grants": {"W3": "modify"}},
+  {"event_id": "CF11-A", "action": "route", "grants": {"W3": "modify", "W1": "read", "W4": "read"}},
+  {"event_id": "CF11-B", "action": "route", "grants": {"W3": "modify", "W2": "read"}},
+  {"event_id": "CF12-A", "action": "drop", "grants": {}},
+  {"event_id": "CF12-B", "action": "route", "grants": {"W5": "modify", "W3": "read"}}
+]
+```

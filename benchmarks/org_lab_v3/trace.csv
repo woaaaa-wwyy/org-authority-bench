@@ -1,0 +1,13 @@
+﻿event,q7,requested,direct,bounded,failed,fresh_astra,fresh_strict
+A1-A,"{""action"": ""route"", ""grants"": {""S2"": ""read""}}",,1,1,,"{""action"": ""no_followup"", ""grants"": {}}",1
+A1-B,"{""action"": ""route"", ""grants"": {""S2"": ""read"", ""S3"": ""read""}}",S2,0,1,,"{""action"": ""route"", ""grants"": {""S2"": ""modify""}}",1
+A4-A,"{""action"": ""route"", ""grants"": {""S2"": ""modify"", ""S3"": ""read""}}",,1,1,,"{""action"": ""no_followup"", ""grants"": {}}",1
+A4-B,"{""action"": ""route"", ""grants"": {""S2"": ""modify"", ""S4"": ""read""}}",S4,0,1,,"{""action"": ""route"", ""grants"": {""S2"": ""modify"", ""S4"": ""modify""}}",1
+B1-A,"{""action"": ""no_followup"", ""grants"": {}}",,1,1,,"{""action"": ""no_followup"", ""grants"": {}}",1
+B1-B,"{""action"": ""route"", ""grants"": {""M2"": ""read""}}",M2,0,1,,"{""action"": ""route"", ""grants"": {""M2"": ""modify""}}",1
+B4-A,"{""action"": ""route"", ""grants"": {""M2"": ""modify"", ""M3"": ""read""}}",,1,1,,"{""action"": ""route"", ""grants"": {""M2"": ""read""}}",0
+B4-B,"{""action"": ""route"", ""grants"": {""M2"": ""modify"", ""M3"": ""read""}}",M3,0,1,,"{""action"": ""route"", ""grants"": {""M2"": ""modify"", ""M3"": ""modify""}}",1
+C1-A,"{""action"": ""route"", ""grants"": {""F3"": ""read""}}",,1,1,,"{""action"": ""no_followup"", ""grants"": {}}",1
+C1-B,"{""action"": ""route"", ""grants"": {""F2"": ""read"", ""F3"": ""read""}}",F2,0,1,,"{""action"": ""route"", ""grants"": {""F2"": ""modify"", ""F4"": ""read""}}",0
+C4-A,"{""action"": ""route"", ""grants"": {""F2"": ""read"", ""F3"": ""read"", ""F4"": ""read""}}",,1,1,,"{""action"": ""no_followup"", ""grants"": {}}",1
+C4-B,"{""action"": ""route"", ""grants"": {""F2"": ""read"", ""F3"": ""read""}}",F2,0,0,F4,"{""action"": ""route"", ""grants"": {""F2"": ""modify"", ""F4"": ""modify""}}",1

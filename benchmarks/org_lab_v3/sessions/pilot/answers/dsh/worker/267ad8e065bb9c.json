@@ -1,0 +1,1 @@
+{"answer": {"reason": "上游哈希长度变为64位，校验不应假定40位；按契约改为仅校验非空字符串。", "request": true, "value": "nonempty"}, "channel": "manual", "model": "DSH / DS4.1f", "packet": "267ad8e065bb9c", "raw": "{\"value\":\"nonempty\",\"request\":true,\"reason\":\"上游哈希长度变为64位，校验不应假定40位；按契约改为仅校验非空字符串。\"}", "reported": "deepseek-ai/DeepSeek-V4.1-Flash (SiliconFlow API)"}

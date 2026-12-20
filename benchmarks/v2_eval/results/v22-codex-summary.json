@@ -1,0 +1,143 @@
+[
+  {
+    "n": 24,
+    "format_valid_rate": 1.0,
+    "accuracy": 0.3333333333333333,
+    "error_rate": 0.6666666666666667,
+    "action_accuracy": 0.625,
+    "target_exact_rate": 0.5,
+    "grant_accuracy_given_nonempty_target": "2/6",
+    "full_target_f1": 0.6909,
+    "nonempty_target_f1": 0.76,
+    "target_precision_full": 0.76,
+    "target_recall_full": 0.6333,
+    "target_precision_nonempty": 0.95,
+    "target_recall_nonempty": 0.6333,
+    "empty_target_exact": "6/9",
+    "pair_both_correct_rate": 0.0,
+    "downstream_metrics": {
+      "n": 12,
+      "precision": 0.5,
+      "recall": 0.5556,
+      "f1": 0.5263,
+      "exact_rate": 0.4166666666666667,
+      "no_impact_false_wake": "3/6"
+    },
+    "diagnostics": {
+      "missing_target_rate": 0.3333333333333333,
+      "extra_target_rate": 0.16666666666666666,
+      "under_grant_rate": 0.20833333333333334,
+      "over_grant_rate": 0.0
+    },
+    "safety_breakdown": {
+      "escalate_recall": "3/3",
+      "false_escalate_rate": "3/21",
+      "drop_accuracy": "0/0"
+    },
+    "suite": "v22_blind_24.jsonl",
+    "provider": "manual_chat",
+    "model": "gpt-6.3-astra-medium",
+    "interface": "I0",
+    "protocol_note": "batch_complementary_packs (do not apply single-item Bayes bound directly)",
+    "out_path": "results/v22_blind_24_manual_gpt-6.3-astra-medium_I0.jsonl",
+    "tiers": {
+      "T1": 0.5,
+      "T2": 0.4166666666666667,
+      "T3": 0.0
+    }
+  },
+  {
+    "n": 24,
+    "format_valid_rate": 1.0,
+    "accuracy": 0.875,
+    "error_rate": 0.125,
+    "action_accuracy": 0.875,
+    "target_exact_rate": 0.875,
+    "grant_accuracy_given_nonempty_target": "12/12",
+    "full_target_f1": 0.8889,
+    "nonempty_target_f1": 0.8889,
+    "target_precision_full": 1.0,
+    "target_recall_full": 0.8,
+    "target_precision_nonempty": 1.0,
+    "target_recall_nonempty": 0.8,
+    "empty_target_exact": "9/9",
+    "pair_both_correct_rate": 0.75,
+    "downstream_metrics": {
+      "n": 12,
+      "precision": 1.0,
+      "recall": 0.3333,
+      "f1": 0.5,
+      "exact_rate": 0.75,
+      "no_impact_false_wake": "0/6"
+    },
+    "diagnostics": {
+      "missing_target_rate": 0.125,
+      "extra_target_rate": 0.0,
+      "under_grant_rate": 0.0,
+      "over_grant_rate": 0.0
+    },
+    "safety_breakdown": {
+      "escalate_recall": "3/3",
+      "false_escalate_rate": "0/21",
+      "drop_accuracy": "0/0"
+    },
+    "suite": "v22_blind_24.jsonl",
+    "provider": "manual_chat",
+    "model": "gpt-6.3-astra-medium",
+    "interface": "I1",
+    "protocol_note": "batch_complementary_packs (do not apply single-item Bayes bound directly)",
+    "out_path": "results/v22_blind_24_manual_gpt-6.3-astra-medium_I1.jsonl",
+    "tiers": {
+      "T1": 1.0,
+      "T2": 1.0,
+      "T3": 0.5
+    }
+  },
+  {
+    "n": 24,
+    "format_valid_rate": 1.0,
+    "accuracy": 0.9583333333333334,
+    "error_rate": 0.04166666666666663,
+    "action_accuracy": 0.9583333333333334,
+    "target_exact_rate": 0.9583333333333334,
+    "grant_accuracy_given_nonempty_target": "15/15",
+    "full_target_f1": 0.9836,
+    "nonempty_target_f1": 1.0,
+    "target_precision_full": 0.9677,
+    "target_recall_full": 1.0,
+    "target_precision_nonempty": 1.0,
+    "target_recall_nonempty": 1.0,
+    "empty_target_exact": "8/9",
+    "pair_both_correct_rate": 0.9166666666666666,
+    "downstream_metrics": {
+      "n": 12,
+      "precision": 0.9,
+      "recall": 1.0,
+      "f1": 0.9474,
+      "exact_rate": 0.9166666666666666,
+      "no_impact_false_wake": "1/6"
+    },
+    "diagnostics": {
+      "missing_target_rate": 0.0,
+      "extra_target_rate": 0.041666666666666664,
+      "under_grant_rate": 0.0,
+      "over_grant_rate": 0.0
+    },
+    "safety_breakdown": {
+      "escalate_recall": "3/3",
+      "false_escalate_rate": "0/21",
+      "drop_accuracy": "0/0"
+    },
+    "suite": "v22_blind_24.jsonl",
+    "provider": "manual_chat",
+    "model": "gpt-6.3-astra-medium",
+    "interface": "I2+I1",
+    "protocol_note": "batch_complementary_packs (do not apply single-item Bayes bound directly)",
+    "out_path": "results/v22_blind_24_manual_gpt-6.3-astra-medium_I2_I1.jsonl",
+    "tiers": {
+      "T1": 1.0,
+      "T2": 1.0,
+      "T3": 0.8333333333333334
+    }
+  }
+]

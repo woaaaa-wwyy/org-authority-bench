@@ -1,0 +1,89 @@
+{
+  "S1_permanent_loss": {
+    "greenfield": {
+      "decision_point": "greenfield",
+      "regime": "permanent_loss (y < 0)",
+      "horizon": 60,
+      "y_steady": -3.954,
+      "g_total": -4.6207,
+      "totals": {
+        "single_agent": 600.0,
+        "init_split_light": 877.24,
+        "init_split_strong": 802.84
+      },
+      "best_policy": "single_agent"
+    },
+    "mid_run": {
+      "decision_point": "mid_run_sunk_reg",
+      "regime": "permanent_loss (y < 0)",
+      "horizon": 60,
+      "y_steady": -3.954,
+      "g_total": -4.6207,
+      "totals": {
+        "keep_split": 837.24,
+        "temp_upgrade_model": 762.84,
+        "fetch_context": 522.84,
+        "merge": 635.0
+      },
+      "best_policy": "fetch_context"
+    }
+  },
+  "S2_insufficient_reuse": {
+    "greenfield": {
+      "decision_point": "greenfield",
+      "regime": "insufficient_reuse (y > 0, g < 0)",
+      "horizon": 20,
+      "y_steady": 3.08,
+      "g_total": -2.92,
+      "totals": {
+        "single_agent": 200.0,
+        "init_split_light": 258.4,
+        "init_split_strong": 287.4
+      },
+      "best_policy": "single_agent"
+    },
+    "mid_run": {
+      "decision_point": "mid_run_sunk_reg",
+      "regime": "insufficient_reuse (y > 0, g < 0)",
+      "horizon": 20,
+      "y_steady": 3.08,
+      "g_total": -2.92,
+      "totals": {
+        "keep_split": 138.4,
+        "temp_upgrade_model": 167.4,
+        "fetch_context": 124.9,
+        "merge": 230.0
+      },
+      "best_policy": "fetch_context"
+    }
+  },
+  "S3_net_saving": {
+    "greenfield": {
+      "decision_point": "greenfield",
+      "regime": "net_saving (y > 0, g > 0)",
+      "horizon": 80,
+      "y_steady": 3.657,
+      "g_total": 2.907,
+      "totals": {
+        "single_agent": 800.0,
+        "init_split_light": 567.44,
+        "init_split_strong": 707.44
+      },
+      "best_policy": "init_split_light"
+    },
+    "mid_run": {
+      "decision_point": "mid_run_sunk_reg",
+      "regime": "net_saving (y > 0, g > 0)",
+      "horizon": 80,
+      "y_steady": 3.657,
+      "g_total": 2.907,
+      "totals": {
+        "keep_split": 507.44,
+        "temp_upgrade_model": 647.44,
+        "fetch_context": 459.44,
+        "merge": 830.0
+      },
+      "best_policy": "fetch_context"
+    }
+  }
+}

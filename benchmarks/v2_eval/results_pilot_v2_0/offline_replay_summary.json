@@ -1,0 +1,54 @@
+{
+  "S1_permanent_loss_long_horizon": {
+    "regime": "permanent_loss (y < 0)",
+    "horizon": 60,
+    "y_steady": -3.954,
+    "g_total": -4.7873,
+    "trigger_overhead_per_event": 1.054,
+    "totals": {
+      "keep_split": 877.24,
+      "temp_upgrade": 697.24,
+      "merge": 635.0
+    },
+    "best_policy": "merge"
+  },
+  "S1b_permanent_loss_short_window_with_resplit": {
+    "regime": "permanent_loss (y < 0)",
+    "horizon": 24,
+    "y_steady": -3.954,
+    "g_total": -4.7873,
+    "trigger_overhead_per_event": 1.054,
+    "totals": {
+      "keep_split": 374.9,
+      "temp_upgrade": 302.9,
+      "merge": 315.0
+    },
+    "best_policy": "temp_upgrade"
+  },
+  "S2_insufficient_reuse_short_burst": {
+    "regime": "insufficient_reuse (y > 0, g < 0)",
+    "horizon": 20,
+    "y_steady": 3.08,
+    "g_total": -2.92,
+    "trigger_overhead_per_event": 0.32,
+    "totals": {
+      "keep_split": 258.4,
+      "temp_upgrade": 287.4,
+      "merge": 230.0
+    },
+    "best_policy": "merge"
+  },
+  "S3_stable_net_saving": {
+    "regime": "net_saving (y > 0, g > 0)",
+    "horizon": 80,
+    "y_steady": 3.657,
+    "g_total": 2.907,
+    "trigger_overhead_per_event": 0.243,
+    "totals": {
+      "keep_split": 567.44,
+      "temp_upgrade": 707.44,
+      "merge": 830.0
+    },
+    "best_policy": "keep_split"
+  }
+}

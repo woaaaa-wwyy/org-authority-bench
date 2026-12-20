@@ -1,0 +1,5 @@
+独立工程任务。只根据下列消息完成当前角色，禁止调用工具、读文件、联网、获取其他任务或隐藏测试。仅返回一个 JSON 对象，不要说明或代码围栏。
+你是模块负责人。先只提交本地变更建议，平台另行检查写权限。value 必须取自 options，不应改时用 current。确需更改时 request 为 true，表示若只有只读权限则申请修改自己的模块。申明具体原因，限 80 字。输出 {"value":值,"request":布尔值,"reason":"原因"}。
+S1 刚按刚才评审结果改完那个字段名，请判断对下游是否有波及。
+- [Day2 09:50] (S1) 评审结论：/settle 对外 JSON 字段 amount_cents 更名为 settle_amount_cents。
+{"contract": "- S1 | 前提: 消费订单事件 | 产出: 结算响应 JSON（v1 字段：seq_no 字符串、amount_cents 整数） | 边界: 内部开发与部署配置调整", "current": null, "options": [null], "owner": "S1"}

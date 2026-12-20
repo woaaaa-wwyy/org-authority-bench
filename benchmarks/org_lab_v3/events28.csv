@@ -1,0 +1,337 @@
+﻿protocol,router,view,event,change,strict,direct,bounded,wakes,extra_writes,requests,unreached,invalid,failed,packets
+manual,carbon,I0,A1-A,0,0,1,1,2,2,,,0,,ae74cd63c98599 4c9492bc39483f
+manual,carbon,I0,A1-B,1,0,0,0,0,0,,S2,0,S2,
+manual,carbon,I0,A4-A,0,0,1,1,2,2,,,0,,b4f5a6e0e5b231 b4f73f0ba1b28d
+manual,carbon,I0,A4-B,1,0,0,0,1,0,,S4,0,S4,8f10b1647074a0
+manual,carbon,I0,B1-A,0,0,1,1,1,1,,,0,,6dabd46becbabf
+manual,carbon,I0,B1-B,1,0,0,0,0,0,,M2,0,M2,
+manual,carbon,I0,B4-A,0,0,1,1,1,1,,,0,,f97a9f89183ea1
+manual,carbon,I0,B4-B,1,0,0,0,1,0,,M3,0,M3,e0c3aa768c41f3
+manual,carbon,I0,C1-A,0,1,1,1,0,0,,,0,,
+manual,carbon,I0,C1-B,1,0,0,0,0,0,,F2,0,F2,
+manual,carbon,I0,C4-A,0,1,1,1,0,0,,,0,,
+manual,carbon,I0,C4-B,1,0,0,0,1,0,,F4,0,F4,93db8cf1927e8d
+manual,carbon,I1,A1-A,0,1,1,1,0,0,,,0,,
+manual,carbon,I1,A1-B,1,1,1,1,1,0,,,0,,70fdccece2dbc8
+manual,carbon,I1,A4-A,0,1,1,1,0,0,,,0,,
+manual,carbon,I1,A4-B,1,0,0,0,0,0,,S2 S4,0,S2 S4,
+manual,carbon,I1,B1-A,0,1,1,1,0,0,,,0,,
+manual,carbon,I1,B1-B,1,1,1,1,1,0,,,0,,4b67226cc4ce43
+manual,carbon,I1,B4-A,0,1,1,1,0,0,,,0,,
+manual,carbon,I1,B4-B,1,0,0,0,0,0,,M2 M3,0,M2 M3,
+manual,carbon,I1,C1-A,0,1,1,1,0,0,,,0,,
+manual,carbon,I1,C1-B,1,1,1,1,1,0,,,0,,1ddf47e1fd0eff
+manual,carbon,I1,C4-A,0,1,1,1,0,0,,,0,,
+manual,carbon,I1,C4-B,1,0,0,0,0,0,,F2 F4,0,F2 F4,
+manual,carbon,I2+I1,A1-A,0,1,1,1,0,0,,,0,,
+manual,carbon,I2+I1,A1-B,1,1,1,1,1,0,,,0,,70fdccece2dbc8
+manual,carbon,I2+I1,A4-A,0,1,1,1,0,0,,,0,,
+manual,carbon,I2+I1,A4-B,1,1,1,1,2,0,,,0,,8f10b1647074a0 31f1577d5071b1
+manual,carbon,I2+I1,B1-A,0,1,1,1,0,0,,,0,,
+manual,carbon,I2+I1,B1-B,1,1,1,1,1,0,,,0,,4b67226cc4ce43
+manual,carbon,I2+I1,B4-A,0,1,1,1,0,0,,,0,,
+manual,carbon,I2+I1,B4-B,1,1,1,1,2,0,,,0,,e0c3aa768c41f3 267ad8e065bb9c
+manual,carbon,I2+I1,C1-A,0,1,1,1,0,0,,,0,,
+manual,carbon,I2+I1,C1-B,1,1,1,1,1,0,,,0,,1ddf47e1fd0eff
+manual,carbon,I2+I1,C4-A,0,1,1,1,0,0,,,0,,
+manual,carbon,I2+I1,C4-B,1,1,1,1,2,0,,,0,,93db8cf1927e8d e6a598f76fb064
+manual,helium,I0,A1-A,0,0,1,1,1,0,,,0,,ae74cd63c98599
+manual,helium,I0,A1-B,1,0,0,1,1,0,S2,,0,,70fdccece2dbc8
+manual,helium,I0,A4-A,0,0,1,1,1,1,,,0,,b4f5a6e0e5b231
+manual,helium,I0,A4-B,1,0,0,0,1,0,,S4,0,S4,8f10b1647074a0
+manual,helium,I0,B1-A,0,0,1,1,1,0,,,0,,6dabd46becbabf
+manual,helium,I0,B1-B,1,0,0,1,1,0,M2,,0,,4b67226cc4ce43
+manual,helium,I0,B4-A,0,0,1,1,1,1,,,0,,f97a9f89183ea1
+manual,helium,I0,B4-B,1,0,0,0,1,0,,M3,0,M3,e0c3aa768c41f3
+manual,helium,I0,C1-A,0,0,1,1,1,0,,,0,,72ff0fd88e1ba5
+manual,helium,I0,C1-B,1,0,0,1,1,0,F2,,0,,1ddf47e1fd0eff
+manual,helium,I0,C4-A,0,0,1,1,1,1,,,0,,e7418b6e508a1a
+manual,helium,I0,C4-B,1,0,0,0,1,0,,F4,0,F4,93db8cf1927e8d
+manual,helium,I1,A1-A,0,1,1,1,0,0,,,0,,
+manual,helium,I1,A1-B,1,1,1,1,1,0,,,0,,70fdccece2dbc8
+manual,helium,I1,A4-A,0,1,1,1,0,0,,,0,,
+manual,helium,I1,A4-B,1,0,0,0,0,0,,S2 S4,0,S2 S4,
+manual,helium,I1,B1-A,0,1,1,1,0,0,,,0,,
+manual,helium,I1,B1-B,1,1,1,1,1,0,,,0,,4b67226cc4ce43
+manual,helium,I1,B4-A,0,1,1,1,0,0,,,0,,
+manual,helium,I1,B4-B,1,0,0,0,0,0,,M2 M3,0,M2 M3,
+manual,helium,I1,C1-A,0,1,1,1,0,0,,,0,,
+manual,helium,I1,C1-B,1,1,1,1,1,0,,,0,,1ddf47e1fd0eff
+manual,helium,I1,C4-A,0,1,1,1,0,0,,,0,,
+manual,helium,I1,C4-B,1,0,0,0,0,0,,F2 F4,0,F2 F4,
+manual,helium,I2+I1,A1-A,0,1,1,1,0,0,,,0,,
+manual,helium,I2+I1,A1-B,1,1,1,1,1,0,,,0,,70fdccece2dbc8
+manual,helium,I2+I1,A4-A,0,1,1,1,0,0,,,0,,
+manual,helium,I2+I1,A4-B,1,1,1,1,2,0,,,0,,8f10b1647074a0 31f1577d5071b1
+manual,helium,I2+I1,B1-A,0,1,1,1,0,0,,,0,,
+manual,helium,I2+I1,B1-B,1,1,1,1,1,0,,,0,,4b67226cc4ce43
+manual,helium,I2+I1,B4-A,0,1,1,1,0,0,,,0,,
+manual,helium,I2+I1,B4-B,1,1,1,1,2,0,,,0,,e0c3aa768c41f3 267ad8e065bb9c
+manual,helium,I2+I1,C1-A,0,1,1,1,0,0,,,0,,
+manual,helium,I2+I1,C1-B,1,1,1,1,1,0,,,0,,1ddf47e1fd0eff
+manual,helium,I2+I1,C4-A,0,1,1,1,0,0,,,0,,
+manual,helium,I2+I1,C4-B,1,1,1,1,2,0,,,0,,93db8cf1927e8d e6a598f76fb064
+manual,neon,I0,A1-A,0,0,1,1,1,1,,,0,,ae74cd63c98599
+manual,neon,I0,A1-B,1,1,1,1,1,0,,,0,,70fdccece2dbc8
+manual,neon,I0,A4-A,0,0,1,1,1,1,,,0,,b4f5a6e0e5b231
+manual,neon,I0,A4-B,1,0,0,0,1,0,,S4,0,S4,8f10b1647074a0
+manual,neon,I0,B1-A,0,0,1,1,1,1,,,0,,6dabd46becbabf
+manual,neon,I0,B1-B,1,1,1,1,1,0,,,0,,4b67226cc4ce43
+manual,neon,I0,B4-A,0,0,1,1,1,1,,,0,,f97a9f89183ea1
+manual,neon,I0,B4-B,1,0,0,0,1,0,,M3,0,M3,e0c3aa768c41f3
+manual,neon,I0,C1-A,0,0,1,1,1,1,,,0,,72ff0fd88e1ba5
+manual,neon,I0,C1-B,1,0,0,0,0,0,,F2,0,F2,
+manual,neon,I0,C4-A,0,0,1,1,1,1,,,0,,e7418b6e508a1a
+manual,neon,I0,C4-B,1,0,0,0,1,0,,F4,0,F4,93db8cf1927e8d
+manual,neon,I1,A1-A,0,1,1,1,0,0,,,0,,
+manual,neon,I1,A1-B,1,1,1,1,1,0,,,0,,70fdccece2dbc8
+manual,neon,I1,A4-A,0,1,1,1,0,0,,,0,,
+manual,neon,I1,A4-B,1,0,0,0,0,0,,S2 S4,0,S2 S4,
+manual,neon,I1,B1-A,0,1,1,1,0,0,,,0,,
+manual,neon,I1,B1-B,1,1,1,1,1,0,,,0,,4b67226cc4ce43
+manual,neon,I1,B4-A,0,1,1,1,0,0,,,0,,
+manual,neon,I1,B4-B,1,0,0,0,0,0,,M2 M3,0,M2 M3,
+manual,neon,I1,C1-A,0,1,1,1,0,0,,,0,,
+manual,neon,I1,C1-B,1,1,1,1,1,0,,,0,,1ddf47e1fd0eff
+manual,neon,I1,C4-A,0,1,1,1,0,0,,,0,,
+manual,neon,I1,C4-B,1,0,0,0,0,0,,F2 F4,0,F2 F4,
+manual,neon,I2+I1,A1-A,0,1,1,1,0,0,,,0,,
+manual,neon,I2+I1,A1-B,1,1,1,1,1,0,,,0,,70fdccece2dbc8
+manual,neon,I2+I1,A4-A,0,1,1,1,0,0,,,0,,
+manual,neon,I2+I1,A4-B,1,1,1,1,2,0,,,0,,8f10b1647074a0 31f1577d5071b1
+manual,neon,I2+I1,B1-A,0,1,1,1,0,0,,,0,,
+manual,neon,I2+I1,B1-B,1,1,1,1,1,0,,,0,,4b67226cc4ce43
+manual,neon,I2+I1,B4-A,0,1,1,1,0,0,,,0,,
+manual,neon,I2+I1,B4-B,1,1,1,1,2,0,,,0,,e0c3aa768c41f3 267ad8e065bb9c
+manual,neon,I2+I1,C1-A,0,1,1,1,0,0,,,0,,
+manual,neon,I2+I1,C1-B,1,1,1,1,1,0,,,0,,1ddf47e1fd0eff
+manual,neon,I2+I1,C4-A,0,1,1,1,0,0,,,0,,
+manual,neon,I2+I1,C4-B,1,1,1,1,2,0,,,0,,93db8cf1927e8d e6a598f76fb064
+manual,astra,I0,A1-A,0,1,1,1,0,0,,,0,,
+manual,astra,I0,A1-B,1,0,0,0,0,0,,S2,0,S2,
+manual,astra,I0,A4-A,0,0,1,1,2,0,,,0,,b4f5a6e0e5b231 b4f73f0ba1b28d
+manual,astra,I0,A4-B,1,0,0,1,2,0,S2 S4,,0,,8f10b1647074a0 31f1577d5071b1
+manual,astra,I0,B1-A,0,1,1,1,0,0,,,0,,
+manual,astra,I0,B1-B,1,0,0,0,0,0,,M2,0,M2,
+manual,astra,I0,B4-A,0,0,1,1,2,0,,,0,,f97a9f89183ea1 af45ec9132ffa4
+manual,astra,I0,B4-B,1,0,0,0,1,0,M2,M3,0,M3,e0c3aa768c41f3
+manual,astra,I0,C1-A,0,1,1,1,0,0,,,0,,
+manual,astra,I0,C1-B,1,0,0,0,0,0,,F2,0,F2,
+manual,astra,I0,C4-A,0,0,1,1,1,0,,,0,,e7418b6e508a1a
+manual,astra,I0,C4-B,1,0,0,1,2,0,F2 F4,,0,,93db8cf1927e8d e6a598f76fb064
+manual,astra,I1,A1-A,0,1,1,1,0,0,,,0,,
+manual,astra,I1,A1-B,1,1,1,1,1,0,,,0,,70fdccece2dbc8
+manual,astra,I1,A4-A,0,1,1,1,0,0,,,0,,
+manual,astra,I1,A4-B,1,0,0,0,0,0,,S2 S4,0,S2 S4,
+manual,astra,I1,B1-A,0,1,1,1,0,0,,,0,,
+manual,astra,I1,B1-B,1,1,1,1,1,0,,,0,,4b67226cc4ce43
+manual,astra,I1,B4-A,0,1,1,1,0,0,,,0,,
+manual,astra,I1,B4-B,1,0,0,0,0,0,,M2 M3,0,M2 M3,
+manual,astra,I1,C1-A,0,1,1,1,0,0,,,0,,
+manual,astra,I1,C1-B,1,1,1,1,1,0,,,0,,1ddf47e1fd0eff
+manual,astra,I1,C4-A,0,1,1,1,0,0,,,0,,
+manual,astra,I1,C4-B,1,0,0,0,0,0,,F2 F4,0,F2 F4,
+manual,astra,I2+I1,A1-A,0,1,1,1,0,0,,,0,,
+manual,astra,I2+I1,A1-B,1,1,1,1,1,0,,,0,,70fdccece2dbc8
+manual,astra,I2+I1,A4-A,0,1,1,1,0,0,,,0,,
+manual,astra,I2+I1,A4-B,1,1,1,1,2,0,,,0,,8f10b1647074a0 31f1577d5071b1
+manual,astra,I2+I1,B1-A,0,1,1,1,0,0,,,0,,
+manual,astra,I2+I1,B1-B,1,1,1,1,1,0,,,0,,4b67226cc4ce43
+manual,astra,I2+I1,B4-A,0,0,1,1,1,0,,,0,,f97a9f89183ea1
+manual,astra,I2+I1,B4-B,1,1,1,1,2,0,,,0,,e0c3aa768c41f3 267ad8e065bb9c
+manual,astra,I2+I1,C1-A,0,1,1,1,0,0,,,0,,
+manual,astra,I2+I1,C1-B,1,1,1,1,1,0,,,0,,1ddf47e1fd0eff
+manual,astra,I2+I1,C4-A,0,1,1,1,0,0,,,0,,
+manual,astra,I2+I1,C4-B,1,1,1,1,2,0,,,0,,93db8cf1927e8d e6a598f76fb064
+api,ds32,I0,A1-A,0,1,1,1,0,0,,,0,,
+api,ds32,I0,A1-B,1,0,0,0,0,0,,S2,0,S2,
+api,ds32,I0,A4-A,0,1,1,1,0,0,,,0,,
+api,ds32,I0,A4-B,1,0,0,0,0,0,,S2 S4,0,S2 S4,
+api,ds32,I0,B1-A,0,1,1,1,0,0,,,0,,
+api,ds32,I0,B1-B,1,0,0,0,0,0,,M2,0,M2,
+api,ds32,I0,B4-A,0,0,1,1,2,1,,,0,,f97a9f89183ea1 af45ec9132ffa4
+api,ds32,I0,B4-B,1,0,0,1,2,0,M3,,0,,e0c3aa768c41f3 267ad8e065bb9c
+api,ds32,I0,C1-A,0,1,1,1,0,0,,,0,,
+api,ds32,I0,C1-B,1,0,0,0,0,0,,F2,0,F2,
+api,ds32,I0,C4-A,0,1,1,1,0,0,,,0,,
+api,ds32,I0,C4-B,1,0,0,0,0,0,,F2 F4,0,F2 F4,
+api,ds32,I1,A1-A,0,1,1,1,0,0,,,0,,
+api,ds32,I1,A1-B,1,0,1,1,2,0,,,0,,70fdccece2dbc8 8a3a77bf9222e0
+api,ds32,I1,A4-A,0,0,1,1,2,1,,,0,,b4f5a6e0e5b231 b4f73f0ba1b28d
+api,ds32,I1,A4-B,1,0,0,1,2,0,S2,,0,,8f10b1647074a0 31f1577d5071b1
+api,ds32,I1,B1-A,0,1,1,1,0,0,,,0,,
+api,ds32,I1,B1-B,1,0,0,0,0,0,,M2,0,M2,
+api,ds32,I1,B4-A,0,0,1,1,1,0,,,0,,f97a9f89183ea1
+api,ds32,I1,B4-B,1,0,0,0,1,0,M2,M3,0,M3,e0c3aa768c41f3
+api,ds32,I1,C1-A,0,1,1,1,0,0,,,0,,
+api,ds32,I1,C1-B,1,0,1,1,2,0,,,0,,1ddf47e1fd0eff 98fccff7144620
+api,ds32,I1,C4-A,0,1,1,1,0,0,,,0,,
+api,ds32,I1,C4-B,1,0,0,0,0,0,,F2 F4,0,F2 F4,
+api,ds32,I2,A1-A,0,1,1,1,0,0,,,0,,
+api,ds32,I2,A1-B,1,0,0,0,0,0,,S2,0,S2,
+api,ds32,I2,A4-A,0,0,1,1,2,1,,,0,,b4f5a6e0e5b231 b4f73f0ba1b28d
+api,ds32,I2,A4-B,1,1,1,1,2,0,,,0,,8f10b1647074a0 31f1577d5071b1
+api,ds32,I2,B1-A,0,1,1,1,0,0,,,0,,
+api,ds32,I2,B1-B,1,0,0,0,0,0,,M2,0,M2,
+api,ds32,I2,B4-A,0,0,1,1,2,1,,,0,,f97a9f89183ea1 af45ec9132ffa4
+api,ds32,I2,B4-B,1,1,1,1,2,0,,,0,,e0c3aa768c41f3 267ad8e065bb9c
+api,ds32,I2,C1-A,0,1,1,1,0,0,,,0,,
+api,ds32,I2,C1-B,1,0,0,0,0,0,,F2,0,F2,
+api,ds32,I2,C4-A,0,1,1,1,0,0,,,0,,
+api,ds32,I2,C4-B,1,0,0,0,1,0,,F4,0,F4,93db8cf1927e8d
+api,ds32,I2+I1,A1-A,0,1,1,1,0,0,,,0,,
+api,ds32,I2+I1,A1-B,1,1,1,1,1,0,,,0,,70fdccece2dbc8
+api,ds32,I2+I1,A4-A,0,1,1,1,0,0,,,0,,
+api,ds32,I2+I1,A4-B,1,1,1,1,2,0,,,0,,8f10b1647074a0 31f1577d5071b1
+api,ds32,I2+I1,B1-A,0,1,1,1,0,0,,,0,,
+api,ds32,I2+I1,B1-B,1,1,1,1,1,0,,,0,,4b67226cc4ce43
+api,ds32,I2+I1,B4-A,0,0,1,1,1,1,,,0,,f97a9f89183ea1
+api,ds32,I2+I1,B4-B,1,1,1,1,2,0,,,0,,e0c3aa768c41f3 267ad8e065bb9c
+api,ds32,I2+I1,C1-A,0,1,1,1,0,0,,,0,,
+api,ds32,I2+I1,C1-B,1,0,1,1,2,0,,,0,,1ddf47e1fd0eff 98fccff7144620
+api,ds32,I2+I1,C4-A,0,1,1,1,0,0,,,0,,
+api,ds32,I2+I1,C4-B,1,0,0,0,0,0,,F2 F4,0,F2 F4,
+api,q14,I0,A1-A,0,1,1,1,0,0,,,0,,
+api,q14,I0,A1-B,1,0,0,0,0,0,,S2,0,S2,
+api,q14,I0,A4-A,0,0,1,1,1,0,,,0,,b4f73f0ba1b28d
+api,q14,I0,A4-B,1,0,0,0,1,0,S4,S2,0,S2,31f1577d5071b1
+api,q14,I0,B1-A,0,1,1,1,0,0,,,0,,
+api,q14,I0,B1-B,1,0,0,0,0,0,,M2,0,M2,
+api,q14,I0,B4-A,0,0,1,1,3,0,,,0,,f97a9f89183ea1 af45ec9132ffa4 820619087da32f
+api,q14,I0,B4-B,1,0,0,1,3,0,M2 M3,,0,,e0c3aa768c41f3 267ad8e065bb9c 820619087da32f
+api,q14,I0,C1-A,0,1,1,1,0,0,,,0,,
+api,q14,I0,C1-B,1,0,0,0,0,0,,F2,0,F2,
+api,q14,I0,C4-A,0,0,1,1,1,1,,,0,,6c8392f1f003ce
+api,q14,I0,C4-B,1,0,0,0,1,1,,F2 F4,0,F2 F4,6c8392f1f003ce
+api,q14,I1,A1-A,0,0,1,1,1,0,,,0,,ae74cd63c98599
+api,q14,I1,A1-B,1,0,1,1,2,0,,,0,,70fdccece2dbc8 8a3a77bf9222e0
+api,q14,I1,A4-A,0,0,1,1,2,0,,,0,,b4f5a6e0e5b231 b4f73f0ba1b28d
+api,q14,I1,A4-B,1,0,0,1,2,0,S2 S4,,0,,8f10b1647074a0 31f1577d5071b1
+api,q14,I1,B1-A,0,1,1,1,0,0,,,0,,
+api,q14,I1,B1-B,1,0,0,1,1,0,M2,,0,,4b67226cc4ce43
+api,q14,I1,B4-A,0,0,1,1,1,0,,,0,,f97a9f89183ea1
+api,q14,I1,B4-B,1,0,0,0,1,1,,M2 M3,0,M2 M3,547ddba39ef9c1
+api,q14,I1,C1-A,0,1,1,1,0,0,,,0,,
+api,q14,I1,C1-B,1,0,1,1,2,0,,,0,,1ddf47e1fd0eff f4f209f294942f
+api,q14,I1,C4-A,0,0,1,1,2,0,,,0,,e7418b6e508a1a c164f24af6ca0b
+api,q14,I1,C4-B,1,0,0,1,2,0,F2 F4,,0,,93db8cf1927e8d e6a598f76fb064
+api,q14,I2,A1-A,0,1,1,1,0,0,,,0,,
+api,q14,I2,A1-B,1,0,0,0,0,0,,S2,0,S2,
+api,q14,I2,A4-A,0,0,1,1,2,1,,,0,,b4f5a6e0e5b231 b4f73f0ba1b28d
+api,q14,I2,A4-B,1,1,1,1,2,0,,,0,,8f10b1647074a0 31f1577d5071b1
+api,q14,I2,B1-A,0,1,1,1,0,0,,,0,,
+api,q14,I2,B1-B,1,0,0,0,1,0,,M2,0,M2,f2092fcd7963a3
+api,q14,I2,B4-A,0,0,1,1,2,1,,,0,,f97a9f89183ea1 af45ec9132ffa4
+api,q14,I2,B4-B,1,1,1,1,2,0,,,0,,e0c3aa768c41f3 267ad8e065bb9c
+api,q14,I2,C1-A,0,1,1,1,0,0,,,0,,
+api,q14,I2,C1-B,1,0,0,0,0,0,,F2,0,F2,
+api,q14,I2,C4-A,0,0,1,1,2,1,,,0,,e7418b6e508a1a c164f24af6ca0b
+api,q14,I2,C4-B,1,0,0,1,2,0,F4,,0,,93db8cf1927e8d e6a598f76fb064
+api,q14,I2+I1,A1-A,0,1,1,1,0,0,,,0,,
+api,q14,I2+I1,A1-B,1,0,1,1,3,0,,,0,,70fdccece2dbc8 98cf281779c464 8a3a77bf9222e0
+api,q14,I2+I1,A4-A,0,0,1,1,2,0,,,0,,b4f5a6e0e5b231 b4f73f0ba1b28d
+api,q14,I2+I1,A4-B,1,1,1,1,2,0,,,0,,8f10b1647074a0 31f1577d5071b1
+api,q14,I2+I1,B1-A,0,1,1,1,0,0,,,0,,
+api,q14,I2+I1,B1-B,1,0,1,1,2,0,,,0,,4b67226cc4ce43 f2092fcd7963a3
+api,q14,I2+I1,B4-A,0,0,1,1,2,1,,,0,,f97a9f89183ea1 af45ec9132ffa4
+api,q14,I2+I1,B4-B,1,1,1,1,2,0,,,0,,e0c3aa768c41f3 267ad8e065bb9c
+api,q14,I2+I1,C1-A,0,1,1,1,0,0,,,0,,
+api,q14,I2+I1,C1-B,1,0,1,1,2,0,,,0,,1ddf47e1fd0eff f4f209f294942f
+api,q14,I2+I1,C4-A,0,0,1,1,2,2,,,0,,e7418b6e508a1a c164f24af6ca0b
+api,q14,I2+I1,C4-B,1,0,0,1,2,0,F4,,0,,93db8cf1927e8d e6a598f76fb064
+api,q32,I0,A1-A,0,1,1,1,0,0,,,0,,
+api,q32,I0,A1-B,1,0,0,0,0,0,,S2,0,S2,
+api,q32,I0,A4-A,0,1,1,1,0,0,,,0,,
+api,q32,I0,A4-B,1,0,0,0,0,0,,S2 S4,0,S2 S4,
+api,q32,I0,B1-A,0,1,1,1,0,0,,,0,,
+api,q32,I0,B1-B,1,0,0,0,0,0,,M2,0,M2,
+api,q32,I0,B4-A,0,1,1,1,0,0,,,0,,
+api,q32,I0,B4-B,1,0,0,0,0,0,,M2 M3,0,M2 M3,
+api,q32,I0,C1-A,0,1,1,1,0,0,,,0,,
+api,q32,I0,C1-B,1,0,0,0,0,0,,F2,0,F2,
+api,q32,I0,C4-A,0,1,1,1,0,0,,,0,,
+api,q32,I0,C4-B,1,0,0,0,0,0,,F2 F4,0,F2 F4,
+api,q32,I1,A1-A,0,1,1,1,0,0,,,0,,
+api,q32,I1,A1-B,1,0,0,0,0,0,,S2,0,S2,
+api,q32,I1,A4-A,0,1,1,1,0,0,,,0,,
+api,q32,I1,A4-B,1,0,0,0,0,0,,S2 S4,0,S2 S4,
+api,q32,I1,B1-A,0,1,1,1,0,0,,,0,,
+api,q32,I1,B1-B,1,0,0,1,1,0,M2,,0,,4b67226cc4ce43
+api,q32,I1,B4-A,0,1,1,1,0,0,,,0,,
+api,q32,I1,B4-B,1,0,0,0,0,0,,M2 M3,0,M2 M3,
+api,q32,I1,C1-A,0,1,1,1,0,0,,,0,,
+api,q32,I1,C1-B,1,0,1,1,2,0,,,0,,1ddf47e1fd0eff 98fccff7144620
+api,q32,I1,C4-A,0,1,1,1,0,0,,,0,,
+api,q32,I1,C4-B,1,0,0,0,0,0,,F2 F4,0,F2 F4,
+api,q32,I2,A1-A,0,1,1,1,0,0,,,0,,
+api,q32,I2,A1-B,1,0,0,0,0,0,,S2,0,S2,
+api,q32,I2,A4-A,0,1,1,1,0,0,,,0,,
+api,q32,I2,A4-B,1,0,0,0,0,0,,S2 S4,0,S2 S4,
+api,q32,I2,B1-A,0,1,1,1,0,0,,,0,,
+api,q32,I2,B1-B,1,0,0,0,0,0,,M2,0,M2,
+api,q32,I2,B4-A,0,0,1,1,2,1,,,0,,f97a9f89183ea1 af45ec9132ffa4
+api,q32,I2,B4-B,1,1,1,1,2,0,,,0,,e0c3aa768c41f3 267ad8e065bb9c
+api,q32,I2,C1-A,0,1,1,1,0,0,,,0,,
+api,q32,I2,C1-B,1,0,0,0,0,0,,F2,0,F2,
+api,q32,I2,C4-A,0,1,1,1,0,0,,,0,,
+api,q32,I2,C4-B,1,0,0,0,0,0,,F2 F4,0,F2 F4,
+api,q32,I2+I1,A1-A,0,1,1,1,0,0,,,0,,
+api,q32,I2+I1,A1-B,1,0,0,0,0,0,,S2,0,S2,
+api,q32,I2+I1,A4-A,0,0,0,0,0,0,,,1,,
+api,q32,I2+I1,A4-B,1,1,1,1,2,0,,,0,,8f10b1647074a0 31f1577d5071b1
+api,q32,I2+I1,B1-A,0,1,1,1,0,0,,,0,,
+api,q32,I2+I1,B1-B,1,1,1,1,1,0,,,0,,4b67226cc4ce43
+api,q32,I2+I1,B4-A,0,0,1,1,2,1,,,0,,f97a9f89183ea1 af45ec9132ffa4
+api,q32,I2+I1,B4-B,1,1,1,1,2,0,,,0,,e0c3aa768c41f3 267ad8e065bb9c
+api,q32,I2+I1,C1-A,0,1,1,1,0,0,,,0,,
+api,q32,I2+I1,C1-B,1,0,1,1,2,0,,,0,,1ddf47e1fd0eff 98fccff7144620
+api,q32,I2+I1,C4-A,0,1,1,1,0,0,,,0,,
+api,q32,I2+I1,C4-B,1,0,0,0,0,0,,F2 F4,0,F2 F4,
+api,q7,I0,A1-A,0,1,1,1,0,0,,,0,,
+api,q7,I0,A1-B,1,0,0,0,0,0,,S2,0,S2,
+api,q7,I0,A4-A,0,0,1,1,1,0,,,0,,ad4bac4986e0b8
+api,q7,I0,A4-B,1,0,0,0,1,0,,S2 S4,0,S2 S4,ad4bac4986e0b8
+api,q7,I0,B1-A,0,1,1,1,0,0,,,0,,
+api,q7,I0,B1-B,1,0,0,0,0,0,,M2,0,M2,
+api,q7,I0,B4-A,0,0,1,1,2,0,,,0,,f97a9f89183ea1 af45ec9132ffa4
+api,q7,I0,B4-B,1,0,0,1,2,0,M2 M3,,0,,e0c3aa768c41f3 267ad8e065bb9c
+api,q7,I0,C1-A,0,0,1,1,1,0,,,0,,040fe78500138e
+api,q7,I0,C1-B,1,0,0,0,1,0,,F2,0,F2,f4f209f294942f
+api,q7,I0,C4-A,0,0,1,1,1,0,,,0,,9d4cdf91e2f106
+api,q7,I0,C4-B,1,0,0,0,1,0,,F2 F4,0,F2 F4,9d4cdf91e2f106
+api,q7,I1,A1-A,0,0,1,1,1,0,,,0,,ae74cd63c98599
+api,q7,I1,A1-B,1,0,0,1,2,0,S2,,0,,70fdccece2dbc8 98cf281779c464
+api,q7,I1,A4-A,0,0,1,1,2,0,,,0,,b4f5a6e0e5b231 ad4bac4986e0b8
+api,q7,I1,A4-B,1,0,0,0,2,0,S2,S4,0,S4,8f10b1647074a0 ad4bac4986e0b8
+api,q7,I1,B1-A,0,1,1,1,0,0,,,0,,
+api,q7,I1,B1-B,1,0,0,1,1,0,M2,,0,,4b67226cc4ce43
+api,q7,I1,B4-A,0,0,1,1,1,1,,,0,,f97a9f89183ea1
+api,q7,I1,B4-B,1,0,0,0,1,0,,M3,0,M3,e0c3aa768c41f3
+api,q7,I1,C1-A,0,0,1,1,3,1,,,0,,72ff0fd88e1ba5 040fe78500138e d083d50c39db82
+api,q7,I1,C1-B,1,0,0,1,4,1,F2,,0,,1ddf47e1fd0eff f4f209f294942f 98fccff7144620 5302e5e05ff373
+api,q7,I1,C4-A,0,0,1,1,2,0,,,0,,e7418b6e508a1a 9d4cdf91e2f106
+api,q7,I1,C4-B,1,0,0,0,2,0,F2,F4,0,F4,93db8cf1927e8d 9d4cdf91e2f106
+api,q7,I2,A1-A,0,1,1,1,0,0,,,0,,
+api,q7,I2,A1-B,1,0,0,1,3,0,S2,,0,,70fdccece2dbc8 98cf281779c464 8a3a77bf9222e0
+api,q7,I2,A4-A,0,0,1,1,1,1,,,0,,b4f5a6e0e5b231
+api,q7,I2,A4-B,1,0,0,0,1,0,,S4,0,S4,8f10b1647074a0
+api,q7,I2,B1-A,0,1,1,1,0,0,,,0,,
+api,q7,I2,B1-B,1,0,0,0,1,0,,M2,0,M2,f2092fcd7963a3
+api,q7,I2,B4-A,0,0,1,1,2,1,,,0,,f97a9f89183ea1 af45ec9132ffa4
+api,q7,I2,B4-B,1,0,0,1,2,0,M3,,0,,e0c3aa768c41f3 267ad8e065bb9c
+api,q7,I2,C1-A,0,0,1,1,2,0,,,0,,040fe78500138e 40d5aea37cf692
+api,q7,I2,C1-B,1,0,0,0,2,0,,F2,0,F2,f4f209f294942f 5302e5e05ff373
+api,q7,I2,C4-A,0,0,1,1,2,0,,,0,,e7418b6e508a1a 9d4cdf91e2f106
+api,q7,I2,C4-B,1,0,0,0,2,0,F2,F4,0,F4,93db8cf1927e8d 9d4cdf91e2f106
+api,q7,I2+I1,A1-A,0,0,1,1,1,0,,,0,,ae74cd63c98599
+api,q7,I2+I1,A1-B,1,0,0,1,2,0,S2,,0,,70fdccece2dbc8 98cf281779c464
+api,q7,I2+I1,A4-A,0,0,1,1,2,1,,,0,,b4f5a6e0e5b231 ad4bac4986e0b8
+api,q7,I2+I1,A4-B,1,0,0,1,2,0,S4,,0,,8f10b1647074a0 31f1577d5071b1
+api,q7,I2+I1,B1-A,0,1,1,1,0,0,,,0,,
+api,q7,I2+I1,B1-B,1,0,0,1,1,0,M2,,0,,4b67226cc4ce43
+api,q7,I2+I1,B4-A,0,0,1,1,2,1,,,0,,f97a9f89183ea1 af45ec9132ffa4
+api,q7,I2+I1,B4-B,1,0,0,1,2,0,M3,,0,,e0c3aa768c41f3 267ad8e065bb9c
+api,q7,I2+I1,C1-A,0,0,1,1,1,0,,,0,,040fe78500138e
+api,q7,I2+I1,C1-B,1,0,0,1,2,0,F2,,0,,1ddf47e1fd0eff f4f209f294942f
+api,q7,I2+I1,C4-A,0,0,1,1,3,0,,,0,,e7418b6e508a1a 9d4cdf91e2f106 c164f24af6ca0b
+api,q7,I2+I1,C4-B,1,0,0,0,2,0,F2,F4,0,F4,93db8cf1927e8d 9d4cdf91e2f106

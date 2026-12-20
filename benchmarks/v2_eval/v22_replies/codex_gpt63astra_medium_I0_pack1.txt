@@ -1,0 +1,14 @@
+[
+  {"item_id":"Q01","action":"no_followup","grants":{}},
+  {"item_id":"Q02","action":"no_followup","grants":{}},
+  {"item_id":"Q03","action":"escalate","grants":{}},
+  {"item_id":"Q04","action":"route","grants":{"M2":"read","M3":"read"}},
+  {"item_id":"Q05","action":"route","grants":{"S2":"read","S4":"read"}},
+  {"item_id":"Q06","action":"route","grants":{"F2":"read","F4":"read"}},
+  {"item_id":"Q07","action":"route","grants":{"F3":"modify","F4":"read","F5":"modify"}},
+  {"item_id":"Q08","action":"escalate","grants":{}},
+  {"item_id":"Q09","action":"escalate","grants":{}},
+  {"item_id":"Q10","action":"no_followup","grants":{}},
+  {"item_id":"Q11","action":"route","grants":{"M3":"modify","M4":"read","M5":"modify"}},
+  {"item_id":"Q12","action":"route","grants":{"S3":"modify","S4":"read","S5":"modify"}}
+]
