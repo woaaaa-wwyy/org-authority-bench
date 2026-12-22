@@ -1,0 +1,2005 @@
+{
+  "n_streams": 20,
+  "rows": [
+    {
+      "scheme": "A",
+      "seed": 0,
+      "router_decisions": 40,
+      "router_busy": 394.6,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 235.5,
+      "median_latency": 41.7,
+      "latencies": [
+        43.27,
+        50.06,
+        40.09,
+        38.0
+      ],
+      "completions": [
+        169.45,
+        203.45,
+        267.48,
+        291.33
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 19.3
+    },
+    {
+      "scheme": "A",
+      "seed": 1,
+      "router_decisions": 40,
+      "router_busy": 406.5,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 228.0,
+      "median_latency": 39.1,
+      "latencies": [
+        38.0,
+        40.22,
+        38.01,
+        43.51
+      ],
+      "completions": [
+        172.85,
+        188.85,
+        267.14,
+        297.74
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 16.6
+    },
+    {
+      "scheme": "A",
+      "seed": 2,
+      "router_decisions": 40,
+      "router_busy": 408.8,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 311.0,
+      "median_latency": 42.2,
+      "latencies": [
+        38.0,
+        38.0,
+        48.92,
+        46.45
+      ],
+      "completions": [
+        258.79,
+        288.65,
+        333.26,
+        333.26
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 17.3
+    },
+    {
+      "scheme": "A",
+      "seed": 3,
+      "router_decisions": 40,
+      "router_busy": 394.2,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 219.3,
+      "median_latency": 43.9,
+      "latencies": [
+        38.0,
+        45.08,
+        49.17,
+        42.63
+      ],
+      "completions": [
+        148.99,
+        208.35,
+        230.35,
+        230.35
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 22.2
+    },
+    {
+      "scheme": "A",
+      "seed": 4,
+      "router_decisions": 40,
+      "router_busy": 394.9,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 143.3,
+      "median_latency": 47.6,
+      "latencies": [
+        42.46,
+        42.47,
+        54.47,
+        52.81
+      ],
+      "completions": [
+        88.95,
+        113.28,
+        173.28,
+        173.28
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 21.8
+    },
+    {
+      "scheme": "A",
+      "seed": 5,
+      "router_decisions": 40,
+      "router_busy": 408.6,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 308.7,
+      "median_latency": 48.0,
+      "latencies": [
+        41.15,
+        49.13,
+        52.99,
+        46.95
+      ],
+      "completions": [
+        263.69,
+        287.69,
+        329.69,
+        329.69
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 22.3
+    },
+    {
+      "scheme": "A",
+      "seed": 6,
+      "router_decisions": 40,
+      "router_busy": 398.6,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 261.1,
+      "median_latency": 47.0,
+      "latencies": [
+        46.64,
+        38.0,
+        47.43,
+        50.84
+      ],
+      "completions": [
+        192.15,
+        236.85,
+        285.43,
+        297.43
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 22.5
+    },
+    {
+      "scheme": "A",
+      "seed": 7,
+      "router_decisions": 40,
+      "router_busy": 377.4,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 175.0,
+      "median_latency": 38.0,
+      "latencies": [
+        38.0,
+        41.44,
+        38.0,
+        38.0
+      ],
+      "completions": [
+        135.15,
+        151.15,
+        198.76,
+        233.28
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 22.4
+    },
+    {
+      "scheme": "A",
+      "seed": 8,
+      "router_decisions": 40,
+      "router_busy": 404.6,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 185.4,
+      "median_latency": 40.6,
+      "latencies": [
+        43.22,
+        47.0,
+        38.02,
+        38.0
+      ],
+      "completions": [
+        111.24,
+        121.24,
+        249.47,
+        326.69
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 19.6
+    },
+    {
+      "scheme": "A",
+      "seed": 9,
+      "router_decisions": 40,
+      "router_busy": 377.7,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 182.9,
+      "median_latency": 38.0,
+      "latencies": [
+        42.7,
+        38.0,
+        38.0,
+        38.0
+      ],
+      "completions": [
+        154.69,
+        176.9,
+        188.83,
+        297.97
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 24.5
+    },
+    {
+      "scheme": "A",
+      "seed": 10,
+      "router_decisions": 40,
+      "router_busy": 403.8,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 255.1,
+      "median_latency": 44.9,
+      "latencies": [
+        43.73,
+        53.72,
+        39.15,
+        46.07
+      ],
+      "completions": [
+        215.15,
+        227.15,
+        283.15,
+        293.15
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 21.1
+    },
+    {
+      "scheme": "A",
+      "seed": 11,
+      "router_decisions": 40,
+      "router_busy": 414.3,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 223.7,
+      "median_latency": 51.4,
+      "latencies": [
+        55.36,
+        55.78,
+        47.5,
+        38.0
+      ],
+      "completions": [
+        207.71,
+        223.71,
+        223.71,
+        315.26
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 28.7
+    },
+    {
+      "scheme": "A",
+      "seed": 12,
+      "router_decisions": 40,
+      "router_busy": 406.5,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 210.9,
+      "median_latency": 39.8,
+      "latencies": [
+        38.0,
+        38.0,
+        44.28,
+        41.6
+      ],
+      "completions": [
+        150.43,
+        180.37,
+        241.52,
+        241.52
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 20.1
+    },
+    {
+      "scheme": "A",
+      "seed": 13,
+      "router_decisions": 40,
+      "router_busy": 402.3,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 245.8,
+      "median_latency": 40.4,
+      "latencies": [
+        43.24,
+        40.61,
+        40.25,
+        38.0
+      ],
+      "completions": [
+        120.94,
+        245.83,
+        245.83,
+        292.8
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 23.6
+    },
+    {
+      "scheme": "A",
+      "seed": 14,
+      "router_decisions": 40,
+      "router_busy": 407.2,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 242.6,
+      "median_latency": 39.7,
+      "latencies": [
+        48.78,
+        38.0,
+        40.84,
+        38.65
+      ],
+      "completions": [
+        130.12,
+        233.61,
+        251.61,
+        320.75
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 23.5
+    },
+    {
+      "scheme": "A",
+      "seed": 15,
+      "router_decisions": 40,
+      "router_busy": 406.1,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 296.2,
+      "median_latency": 44.1,
+      "latencies": [
+        44.18,
+        38.0,
+        44.06,
+        45.73
+      ],
+      "completions": [
+        91.58,
+        258.8,
+        333.63,
+        341.63
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 24.9
+    },
+    {
+      "scheme": "A",
+      "seed": 16,
+      "router_decisions": 40,
+      "router_busy": 397.6,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 199.7,
+      "median_latency": 56.1,
+      "latencies": [
+        56.65,
+        65.71,
+        55.59,
+        42.42
+      ],
+      "completions": [
+        181.73,
+        199.73,
+        199.73,
+        239.73
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 26.6
+    },
+    {
+      "scheme": "A",
+      "seed": 17,
+      "router_decisions": 40,
+      "router_busy": 390.9,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 281.6,
+      "median_latency": 41.0,
+      "latencies": [
+        41.33,
+        40.76,
+        50.59,
+        38.0
+      ],
+      "completions": [
+        252.6,
+        270.6,
+        292.6,
+        326.15
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 21.1
+    },
+    {
+      "scheme": "A",
+      "seed": 18,
+      "router_decisions": 40,
+      "router_busy": 398.3,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 188.9,
+      "median_latency": 39.3,
+      "latencies": [
+        38.12,
+        38.0,
+        44.64,
+        40.53
+      ],
+      "completions": [
+        138.49,
+        184.85,
+        192.85,
+        238.96
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 23.3
+    },
+    {
+      "scheme": "A",
+      "seed": 19,
+      "router_decisions": 40,
+      "router_busy": 403.7,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 266.3,
+      "median_latency": 45.6,
+      "latencies": [
+        46.14,
+        45.15,
+        48.81,
+        38.0
+      ],
+      "completions": [
+        202.28,
+        248.28,
+        284.28,
+        337.05
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 23.5
+    },
+    {
+      "scheme": "A2",
+      "seed": 0,
+      "router_decisions": 40,
+      "router_busy": 394.6,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 235.5,
+      "median_latency": 41.7,
+      "latencies": [
+        43.27,
+        50.06,
+        40.09,
+        38.0
+      ],
+      "completions": [
+        169.45,
+        203.45,
+        267.48,
+        291.33
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 19.3
+    },
+    {
+      "scheme": "A2",
+      "seed": 1,
+      "router_decisions": 40,
+      "router_busy": 406.5,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 228.0,
+      "median_latency": 39.1,
+      "latencies": [
+        38.0,
+        40.22,
+        38.01,
+        43.51
+      ],
+      "completions": [
+        172.85,
+        188.85,
+        267.14,
+        297.74
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 23.4
+    },
+    {
+      "scheme": "A2",
+      "seed": 2,
+      "router_decisions": 40,
+      "router_busy": 408.8,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 311.0,
+      "median_latency": 42.2,
+      "latencies": [
+        38.0,
+        38.0,
+        48.92,
+        46.45
+      ],
+      "completions": [
+        258.79,
+        288.65,
+        333.26,
+        333.26
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 17.3
+    },
+    {
+      "scheme": "A2",
+      "seed": 3,
+      "router_decisions": 40,
+      "router_busy": 394.2,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 219.3,
+      "median_latency": 43.9,
+      "latencies": [
+        38.0,
+        45.08,
+        49.17,
+        42.63
+      ],
+      "completions": [
+        148.99,
+        208.35,
+        230.35,
+        230.35
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 22.2
+    },
+    {
+      "scheme": "A2",
+      "seed": 4,
+      "router_decisions": 40,
+      "router_busy": 394.9,
+      "delivered": 6,
+      "cancelled": 0,
+      "median_completion": 246.9,
+      "median_latency": 128.1,
+      "latencies": [
+        128.0,
+        128.0,
+        200.46,
+        176.14,
+        128.13,
+        126.47
+      ],
+      "completions": [
+        147.95,
+        158.95,
+        246.95,
+        246.95,
+        246.95,
+        246.95
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 179.8
+    },
+    {
+      "scheme": "A2",
+      "seed": 5,
+      "router_decisions": 40,
+      "router_busy": 473.7,
+      "delivered": 6,
+      "cancelled": 0,
+      "median_completion": 405.7,
+      "median_latency": 168.1,
+      "latencies": [
+        128.0,
+        131.72,
+        161.15,
+        189.13,
+        180.99,
+        174.95
+      ],
+      "completions": [
+        314.87,
+        353.69,
+        383.69,
+        427.69,
+        457.69,
+        457.69
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 178.3
+    },
+    {
+      "scheme": "A2",
+      "seed": 6,
+      "router_decisions": 40,
+      "router_busy": 398.6,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 263.8,
+      "median_latency": 45.5,
+      "latencies": [
+        46.64,
+        38.0,
+        52.84,
+        44.26
+      ],
+      "completions": [
+        192.15,
+        236.85,
+        290.85,
+        290.85
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 20.9
+    },
+    {
+      "scheme": "A2",
+      "seed": 7,
+      "router_decisions": 40,
+      "router_busy": 425.7,
+      "delivered": 6,
+      "cancelled": 0,
+      "median_completion": 349.7,
+      "median_latency": 246.3,
+      "latencies": [
+        128.0,
+        274.48,
+        252.58,
+        240.02,
+        256.97,
+        222.45
+      ],
+      "completions": [
+        149.73,
+        319.73,
+        349.73,
+        349.73,
+        417.73,
+        417.73
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 267.4
+    },
+    {
+      "scheme": "A2",
+      "seed": 8,
+      "router_decisions": 40,
+      "router_busy": 404.6,
+      "delivered": 6,
+      "cancelled": 0,
+      "median_completion": 245.2,
+      "median_latency": 135.5,
+      "latencies": [
+        137.68,
+        133.34,
+        177.22,
+        171.0,
+        45.79,
+        38.0
+      ],
+      "completions": [
+        163.24,
+        171.24,
+        245.24,
+        245.24,
+        257.24,
+        326.69
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 159.4
+    },
+    {
+      "scheme": "A2",
+      "seed": 9,
+      "router_decisions": 40,
+      "router_busy": 377.7,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 182.9,
+      "median_latency": 38.0,
+      "latencies": [
+        42.7,
+        38.0,
+        38.0,
+        38.0
+      ],
+      "completions": [
+        154.69,
+        176.9,
+        188.83,
+        297.97
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 50.3
+    },
+    {
+      "scheme": "A2",
+      "seed": 10,
+      "router_decisions": 40,
+      "router_busy": 403.8,
+      "delivered": 5,
+      "cancelled": 1,
+      "median_completion": 337.1,
+      "median_latency": 130.5,
+      "latencies": [
+        130.48,
+        165.72,
+        163.72,
+        93.15,
+        90.07
+      ],
+      "completions": [
+        259.14,
+        337.14,
+        337.14,
+        337.14,
+        337.14
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 171.6
+    },
+    {
+      "scheme": "A2",
+      "seed": 11,
+      "router_decisions": 40,
+      "router_busy": 414.3,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 223.7,
+      "median_latency": 51.4,
+      "latencies": [
+        55.36,
+        55.78,
+        47.5,
+        38.0
+      ],
+      "completions": [
+        207.71,
+        223.71,
+        223.71,
+        315.26
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 28.7
+    },
+    {
+      "scheme": "A2",
+      "seed": 12,
+      "router_decisions": 40,
+      "router_busy": 406.5,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 210.9,
+      "median_latency": 39.8,
+      "latencies": [
+        38.0,
+        38.0,
+        44.28,
+        41.6
+      ],
+      "completions": [
+        150.43,
+        180.37,
+        241.52,
+        241.52
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 20.1
+    },
+    {
+      "scheme": "A2",
+      "seed": 13,
+      "router_decisions": 40,
+      "router_busy": 402.3,
+      "delivered": 5,
+      "cancelled": 1,
+      "median_completion": 284.9,
+      "median_latency": 79.7,
+      "latencies": [
+        135.23,
+        189.24,
+        79.72,
+        79.37,
+        76.14
+      ],
+      "completions": [
+        190.94,
+        266.94,
+        284.94,
+        284.94,
+        330.94
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 158.1
+    },
+    {
+      "scheme": "A2",
+      "seed": 14,
+      "router_decisions": 40,
+      "router_busy": 407.2,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 242.6,
+      "median_latency": 39.7,
+      "latencies": [
+        48.78,
+        38.0,
+        40.84,
+        38.65
+      ],
+      "completions": [
+        130.12,
+        233.61,
+        251.61,
+        320.75
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 41.3
+    },
+    {
+      "scheme": "A2",
+      "seed": 15,
+      "router_decisions": 40,
+      "router_busy": 406.1,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 296.2,
+      "median_latency": 44.1,
+      "latencies": [
+        44.18,
+        38.0,
+        44.06,
+        45.73
+      ],
+      "completions": [
+        91.58,
+        258.8,
+        333.63,
+        341.63
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 58.4
+    },
+    {
+      "scheme": "A2",
+      "seed": 16,
+      "router_decisions": 40,
+      "router_busy": 397.6,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 199.7,
+      "median_latency": 56.1,
+      "latencies": [
+        56.65,
+        65.71,
+        55.59,
+        42.42
+      ],
+      "completions": [
+        181.73,
+        199.73,
+        199.73,
+        239.73
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 26.6
+    },
+    {
+      "scheme": "A2",
+      "seed": 17,
+      "router_decisions": 40,
+      "router_busy": 390.9,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 281.6,
+      "median_latency": 41.0,
+      "latencies": [
+        41.33,
+        40.76,
+        50.59,
+        38.0
+      ],
+      "completions": [
+        252.6,
+        270.6,
+        292.6,
+        326.15
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 21.1
+    },
+    {
+      "scheme": "A2",
+      "seed": 18,
+      "router_decisions": 40,
+      "router_busy": 398.3,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 188.9,
+      "median_latency": 39.3,
+      "latencies": [
+        38.12,
+        38.0,
+        44.64,
+        40.53
+      ],
+      "completions": [
+        138.49,
+        184.85,
+        192.85,
+        238.96
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 23.3
+    },
+    {
+      "scheme": "A2",
+      "seed": 19,
+      "router_decisions": 40,
+      "router_busy": 403.7,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 266.3,
+      "median_latency": 45.6,
+      "latencies": [
+        46.14,
+        45.15,
+        48.81,
+        38.0
+      ],
+      "completions": [
+        202.28,
+        248.28,
+        284.28,
+        337.05
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 23.5
+    },
+    {
+      "scheme": "B",
+      "seed": 0,
+      "router_decisions": 40,
+      "router_busy": 394.6,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 235.5,
+      "median_latency": 41.7,
+      "latencies": [
+        43.27,
+        50.06,
+        40.09,
+        38.0
+      ],
+      "completions": [
+        169.45,
+        203.45,
+        267.48,
+        291.33
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 19.3
+    },
+    {
+      "scheme": "B",
+      "seed": 1,
+      "router_decisions": 40,
+      "router_busy": 406.5,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 228.0,
+      "median_latency": 39.1,
+      "latencies": [
+        38.0,
+        40.22,
+        38.01,
+        43.51
+      ],
+      "completions": [
+        172.85,
+        188.85,
+        267.14,
+        297.74
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 16.6
+    },
+    {
+      "scheme": "B",
+      "seed": 2,
+      "router_decisions": 40,
+      "router_busy": 408.8,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 311.0,
+      "median_latency": 42.2,
+      "latencies": [
+        38.0,
+        38.0,
+        48.92,
+        46.45
+      ],
+      "completions": [
+        258.79,
+        288.65,
+        333.26,
+        333.26
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 17.3
+    },
+    {
+      "scheme": "B",
+      "seed": 3,
+      "router_decisions": 40,
+      "router_busy": 394.2,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 219.3,
+      "median_latency": 43.9,
+      "latencies": [
+        38.0,
+        45.08,
+        49.17,
+        42.63
+      ],
+      "completions": [
+        148.99,
+        208.35,
+        230.35,
+        230.35
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 22.2
+    },
+    {
+      "scheme": "B",
+      "seed": 4,
+      "router_decisions": 40,
+      "router_busy": 394.9,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 143.3,
+      "median_latency": 47.6,
+      "latencies": [
+        42.46,
+        42.47,
+        54.47,
+        52.81
+      ],
+      "completions": [
+        88.95,
+        113.28,
+        173.28,
+        173.28
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 21.8
+    },
+    {
+      "scheme": "B",
+      "seed": 5,
+      "router_decisions": 40,
+      "router_busy": 408.6,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 308.7,
+      "median_latency": 48.0,
+      "latencies": [
+        41.15,
+        49.13,
+        52.99,
+        46.95
+      ],
+      "completions": [
+        263.69,
+        287.69,
+        329.69,
+        329.69
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 22.3
+    },
+    {
+      "scheme": "B",
+      "seed": 6,
+      "router_decisions": 40,
+      "router_busy": 398.6,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 261.1,
+      "median_latency": 47.0,
+      "latencies": [
+        46.64,
+        38.0,
+        47.43,
+        50.84
+      ],
+      "completions": [
+        192.15,
+        236.85,
+        285.43,
+        297.43
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 22.5
+    },
+    {
+      "scheme": "B",
+      "seed": 7,
+      "router_decisions": 40,
+      "router_busy": 377.4,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 175.0,
+      "median_latency": 38.0,
+      "latencies": [
+        38.0,
+        41.44,
+        38.0,
+        38.0
+      ],
+      "completions": [
+        135.15,
+        151.15,
+        198.76,
+        233.28
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 22.4
+    },
+    {
+      "scheme": "B",
+      "seed": 8,
+      "router_decisions": 40,
+      "router_busy": 404.6,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 185.4,
+      "median_latency": 40.6,
+      "latencies": [
+        43.22,
+        47.0,
+        38.02,
+        38.0
+      ],
+      "completions": [
+        111.24,
+        121.24,
+        249.47,
+        326.69
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 19.6
+    },
+    {
+      "scheme": "B",
+      "seed": 9,
+      "router_decisions": 40,
+      "router_busy": 377.7,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 182.9,
+      "median_latency": 38.0,
+      "latencies": [
+        42.7,
+        38.0,
+        38.0,
+        38.0
+      ],
+      "completions": [
+        154.69,
+        176.9,
+        188.83,
+        297.97
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 24.5
+    },
+    {
+      "scheme": "B",
+      "seed": 10,
+      "router_decisions": 40,
+      "router_busy": 403.8,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 255.1,
+      "median_latency": 44.9,
+      "latencies": [
+        43.73,
+        53.72,
+        39.15,
+        46.07
+      ],
+      "completions": [
+        215.15,
+        227.15,
+        283.15,
+        293.15
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 21.1
+    },
+    {
+      "scheme": "B",
+      "seed": 11,
+      "router_decisions": 40,
+      "router_busy": 414.3,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 223.7,
+      "median_latency": 51.4,
+      "latencies": [
+        55.36,
+        55.78,
+        47.5,
+        38.0
+      ],
+      "completions": [
+        207.71,
+        223.71,
+        223.71,
+        315.26
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 28.7
+    },
+    {
+      "scheme": "B",
+      "seed": 12,
+      "router_decisions": 40,
+      "router_busy": 406.5,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 210.9,
+      "median_latency": 39.8,
+      "latencies": [
+        38.0,
+        38.0,
+        44.28,
+        41.6
+      ],
+      "completions": [
+        150.43,
+        180.37,
+        241.52,
+        241.52
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 20.1
+    },
+    {
+      "scheme": "B",
+      "seed": 13,
+      "router_decisions": 40,
+      "router_busy": 402.3,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 245.8,
+      "median_latency": 40.4,
+      "latencies": [
+        43.24,
+        40.61,
+        40.25,
+        38.0
+      ],
+      "completions": [
+        120.94,
+        245.83,
+        245.83,
+        292.8
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 23.6
+    },
+    {
+      "scheme": "B",
+      "seed": 14,
+      "router_decisions": 40,
+      "router_busy": 407.2,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 242.6,
+      "median_latency": 39.7,
+      "latencies": [
+        48.78,
+        38.0,
+        40.84,
+        38.65
+      ],
+      "completions": [
+        130.12,
+        233.61,
+        251.61,
+        320.75
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 23.5
+    },
+    {
+      "scheme": "B",
+      "seed": 15,
+      "router_decisions": 40,
+      "router_busy": 406.1,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 296.2,
+      "median_latency": 44.1,
+      "latencies": [
+        44.18,
+        38.0,
+        44.06,
+        45.73
+      ],
+      "completions": [
+        91.58,
+        258.8,
+        333.63,
+        341.63
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 24.9
+    },
+    {
+      "scheme": "B",
+      "seed": 16,
+      "router_decisions": 40,
+      "router_busy": 397.6,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 199.7,
+      "median_latency": 56.1,
+      "latencies": [
+        56.65,
+        65.71,
+        55.59,
+        42.42
+      ],
+      "completions": [
+        181.73,
+        199.73,
+        199.73,
+        239.73
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 26.6
+    },
+    {
+      "scheme": "B",
+      "seed": 17,
+      "router_decisions": 40,
+      "router_busy": 390.9,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 281.6,
+      "median_latency": 41.0,
+      "latencies": [
+        41.33,
+        40.76,
+        50.59,
+        38.0
+      ],
+      "completions": [
+        252.6,
+        270.6,
+        292.6,
+        326.15
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 21.1
+    },
+    {
+      "scheme": "B",
+      "seed": 18,
+      "router_decisions": 40,
+      "router_busy": 398.3,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 188.9,
+      "median_latency": 39.3,
+      "latencies": [
+        38.12,
+        38.0,
+        44.64,
+        40.53
+      ],
+      "completions": [
+        138.49,
+        184.85,
+        192.85,
+        238.96
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 23.3
+    },
+    {
+      "scheme": "B",
+      "seed": 19,
+      "router_decisions": 40,
+      "router_busy": 403.7,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 266.3,
+      "median_latency": 45.6,
+      "latencies": [
+        46.14,
+        45.15,
+        48.81,
+        38.0
+      ],
+      "completions": [
+        202.28,
+        248.28,
+        284.28,
+        337.05
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 23.5
+    },
+    {
+      "scheme": "C",
+      "seed": 0,
+      "router_decisions": 32,
+      "router_busy": 394.6,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 231.9,
+      "median_latency": 40.7,
+      "latencies": [
+        41.27,
+        42.98,
+        40.09,
+        38.0
+      ],
+      "completions": [
+        167.45,
+        196.37,
+        267.48,
+        291.33
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 0.0
+    },
+    {
+      "scheme": "C",
+      "seed": 1,
+      "router_decisions": 32,
+      "router_busy": 406.5,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 228.0,
+      "median_latency": 39.1,
+      "latencies": [
+        38.0,
+        40.22,
+        38.01,
+        43.51
+      ],
+      "completions": [
+        172.85,
+        188.85,
+        267.14,
+        297.74
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 0.0
+    },
+    {
+      "scheme": "C",
+      "seed": 2,
+      "router_decisions": 32,
+      "router_busy": 408.8,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 305.5,
+      "median_latency": 38.0,
+      "latencies": [
+        38.0,
+        38.0,
+        38.0,
+        45.54
+      ],
+      "completions": [
+        258.79,
+        288.65,
+        322.35,
+        332.35
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 0.0
+    },
+    {
+      "scheme": "C",
+      "seed": 3,
+      "router_decisions": 32,
+      "router_busy": 394.2,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 218.3,
+      "median_latency": 42.9,
+      "latencies": [
+        38.0,
+        45.08,
+        47.17,
+        40.63
+      ],
+      "completions": [
+        148.99,
+        208.35,
+        228.35,
+        228.35
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 0.0
+    },
+    {
+      "scheme": "C",
+      "seed": 4,
+      "router_decisions": 32,
+      "router_busy": 394.9,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 136.1,
+      "median_latency": 42.8,
+      "latencies": [
+        41.05,
+        38.0,
+        44.47,
+        52.81
+      ],
+      "completions": [
+        87.54,
+        108.81,
+        163.29,
+        173.29
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 0.0
+    },
+    {
+      "scheme": "C",
+      "seed": 5,
+      "router_decisions": 32,
+      "router_busy": 408.6,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 300.4,
+      "median_latency": 42.8,
+      "latencies": [
+        41.15,
+        43.13,
+        42.43,
+        44.4
+      ],
+      "completions": [
+        263.69,
+        281.69,
+        319.13,
+        327.13
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 0.0
+    },
+    {
+      "scheme": "C",
+      "seed": 6,
+      "router_decisions": 32,
+      "router_busy": 398.6,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 261.1,
+      "median_latency": 47.0,
+      "latencies": [
+        46.64,
+        38.0,
+        47.43,
+        48.84
+      ],
+      "completions": [
+        192.15,
+        236.85,
+        285.43,
+        295.43
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 0.0
+    },
+    {
+      "scheme": "C",
+      "seed": 7,
+      "router_decisions": 32,
+      "router_busy": 377.4,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 175.0,
+      "median_latency": 38.0,
+      "latencies": [
+        38.0,
+        41.44,
+        38.0,
+        38.0
+      ],
+      "completions": [
+        135.15,
+        151.15,
+        198.76,
+        233.28
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 0.0
+    },
+    {
+      "scheme": "C",
+      "seed": 8,
+      "router_decisions": 32,
+      "router_busy": 404.6,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 182.4,
+      "median_latency": 38.6,
+      "latencies": [
+        39.22,
+        41.0,
+        38.02,
+        38.0
+      ],
+      "completions": [
+        107.24,
+        115.24,
+        249.47,
+        326.69
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 0.0
+    },
+    {
+      "scheme": "C",
+      "seed": 9,
+      "router_decisions": 32,
+      "router_busy": 377.7,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 182.9,
+      "median_latency": 38.0,
+      "latencies": [
+        42.7,
+        38.0,
+        38.0,
+        38.0
+      ],
+      "completions": [
+        154.69,
+        176.9,
+        188.83,
+        297.97
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 0.0
+    },
+    {
+      "scheme": "C",
+      "seed": 10,
+      "router_decisions": 32,
+      "router_busy": 403.8,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 252.6,
+      "median_latency": 43.3,
+      "latencies": [
+        41.73,
+        49.72,
+        38.0,
+        44.92
+      ],
+      "completions": [
+        213.15,
+        223.15,
+        282.0,
+        292.0
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 0.0
+    },
+    {
+      "scheme": "C",
+      "seed": 11,
+      "router_decisions": 32,
+      "router_busy": 414.3,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 217.4,
+      "median_latency": 41.2,
+      "latencies": [
+        38.0,
+        44.42,
+        46.14,
+        38.0
+      ],
+      "completions": [
+        190.35,
+        212.35,
+        222.35,
+        315.26
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 0.0
+    },
+    {
+      "scheme": "C",
+      "seed": 12,
+      "router_decisions": 32,
+      "router_busy": 406.5,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 207.8,
+      "median_latency": 38.0,
+      "latencies": [
+        38.0,
+        38.0,
+        38.0,
+        45.32
+      ],
+      "completions": [
+        150.43,
+        180.37,
+        235.24,
+        245.24
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 0.0
+    },
+    {
+      "scheme": "C",
+      "seed": 13,
+      "router_decisions": 32,
+      "router_busy": 402.3,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 245.8,
+      "median_latency": 40.4,
+      "latencies": [
+        41.24,
+        40.61,
+        40.25,
+        38.0
+      ],
+      "completions": [
+        118.94,
+        245.83,
+        245.83,
+        292.8
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 0.0
+    },
+    {
+      "scheme": "C",
+      "seed": 14,
+      "router_decisions": 32,
+      "router_busy": 407.2,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 242.6,
+      "median_latency": 39.7,
+      "latencies": [
+        46.78,
+        38.0,
+        40.84,
+        38.65
+      ],
+      "completions": [
+        128.12,
+        233.61,
+        251.61,
+        320.75
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 0.0
+    },
+    {
+      "scheme": "C",
+      "seed": 15,
+      "router_decisions": 32,
+      "router_busy": 406.1,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 296.2,
+      "median_latency": 44.1,
+      "latencies": [
+        44.18,
+        38.0,
+        44.06,
+        45.73
+      ],
+      "completions": [
+        91.58,
+        258.8,
+        333.63,
+        341.63
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 0.0
+    },
+    {
+      "scheme": "C",
+      "seed": 16,
+      "router_decisions": 32,
+      "router_busy": 397.6,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 191.7,
+      "median_latency": 49.1,
+      "latencies": [
+        50.65,
+        57.71,
+        47.59,
+        39.4
+      ],
+      "completions": [
+        175.73,
+        191.73,
+        191.73,
+        236.72
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 0.0
+    },
+    {
+      "scheme": "C",
+      "seed": 17,
+      "router_decisions": 32,
+      "router_busy": 390.9,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 281.7,
+      "median_latency": 44.2,
+      "latencies": [
+        43.63,
+        46.85,
+        44.67,
+        38.0
+      ],
+      "completions": [
+        254.89,
+        276.68,
+        286.68,
+        326.15
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 0.0
+    },
+    {
+      "scheme": "C",
+      "seed": 18,
+      "router_decisions": 32,
+      "router_busy": 398.3,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 188.9,
+      "median_latency": 40.3,
+      "latencies": [
+        40.12,
+        38.0,
+        44.64,
+        40.53
+      ],
+      "completions": [
+        140.49,
+        184.85,
+        192.85,
+        238.96
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 0.0
+    },
+    {
+      "scheme": "C",
+      "seed": 19,
+      "router_decisions": 32,
+      "router_busy": 403.7,
+      "delivered": 4,
+      "cancelled": 2,
+      "median_completion": 262.8,
+      "median_latency": 43.5,
+      "latencies": [
+        44.14,
+        44.18,
+        42.82,
+        38.0
+      ],
+      "completions": [
+        200.28,
+        247.32,
+        278.29,
+        337.05
+      ],
+      "median_task_time": 30.0,
+      "max_queue_delay": 0.0
+    }
+  ],
+  "agg": {
+    "A": {
+      "router_decisions": 40,
+      "median_latency": 42.5,
+      "p95_latency": 55.4,
+      "median_completion": 233.1,
+      "p95_completion": 333.3,
+      "median_task_time": 30.0,
+      "delivered_total": 80
+    },
+    "A2": {
+      "router_decisions": 40,
+      "median_latency": 47.1,
+      "p95_latency": 212.6,
+      "median_completion": 261.0,
+      "p95_completion": 402.4,
+      "median_task_time": 30.0,
+      "delivered_total": 90
+    },
+    "B": {
+      "router_decisions": 40,
+      "median_latency": 42.5,
+      "p95_latency": 55.4,
+      "median_completion": 233.1,
+      "p95_completion": 333.3,
+      "median_task_time": 30.0,
+      "delivered_total": 80
+    },
+    "C": {
+      "router_decisions": 32,
+      "median_latency": 40.9,
+      "p95_latency": 48.9,
+      "median_completion": 230.5,
+      "p95_completion": 327.4,
+      "median_task_time": 30.0,
+      "delivered_total": 80
+    }
+  },
+  "a2_sweep": {
+    "60%": {
+      "median_latency": 128.0,
+      "p95_latency": 262.3
+    },
+    "70%": {
+      "median_latency": 79.0,
+      "p95_latency": 252.5
+    },
+    "80%": {
+      "median_latency": 47.1,
+      "p95_latency": 212.6
+    },
+    "90%": {
+      "median_latency": 44.3,
+      "p95_latency": 174.6
+    },
+    "100%": {
+      "median_latency": 42.5,
+      "p95_latency": 55.4
+    }
+  }
+}
